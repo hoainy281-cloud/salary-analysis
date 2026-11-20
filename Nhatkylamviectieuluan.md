@@ -6,6 +6,58 @@ Tệp này tự động lưu vết các phiên làm việc giữa Nhóm sinh vi�
 
 ---
 
+## [2026-11-19 10:45] - Biên Soạn Toàn Diện Báo Cáo Tiểu Luận Chuẩn APA 7th (.docx), Xuất Bản 9 Biểu Đồ 300 DPI & Hướng Dẫn Vấn Đáp
+- **Môi trường:** Windows, Antigravity IDE, Python 3, python-docx, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Microsoft Word
+- **Mục tiêu phiên:** Hoàn thiện và xuất bản toàn diện bản thảo Báo cáo Tiểu luận học thuật chính thức dạng tệp Microsoft Word (`BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx`) cho đề tài PRJ-24 ("Dự báo Mức lương và Định chuẩn Thu nhập Nhân sự Toàn cầu"); đồng thời xuất bản bộ ấn phẩm 9 biểu đồ nghiên cứu thực nghiệm độ phân giải cao 300 DPI trong thư mục `figures/`, và lập tài liệu đánh giá tiến độ, hướng dẫn chạy thực nghiệm Machine Learning kèm cẩm nang vấn đáp trực tiếp (`DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md`).
+- **Nội dung đã hoàn thành:**
+  - *Xuất bản Báo cáo Tiểu luận hoàn chỉnh chuẩn học thuật APA 7th (`BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx`):*
+    + Quy mô báo cáo: Dài hơn 23,400 từ, gồm 418 đoạn văn học thuật chuẩn mực và 21 bảng biểu Word có thể tùy biến, chỉnh sửa số liệu trực tiếp.
+    + Thể thức trình bày chuẩn mực theo quy định đào tạo và APA 7th: Khổ giấy A4 tiêu chuẩn (210 x 297 mm), căn lề chuẩn (Trên: 2.0 cm, Dưới: 2.0 cm, Trái: 3.0 cm, Phải: 2.0 cm); định dạng phông chữ Times New Roman cỡ 13pt, dãn dòng 1.5 lines, khoảng cách đoạn Spacing Before 0pt, After 6pt; hệ thống tiêu đề phân cấp khoa học từ Heading 1 đến Heading 4; tự động đánh số trang ở Footer góc phải (`Trang X / Y`).
+    + Tích hợp đầy đủ các trang hành chính và thủ tục học thuật: Trang bìa chính thức, Trang bìa phụ, Lời cam đoan liêm chính học thuật kèm vị trí ký tên của 2 sinh viên, Lời cảm ơn, Mục lục tự động (hỗ trợ phím tắt F9 để cập nhật số trang hoàn hảo), Danh mục từ viết tắt và thuật ngữ (HRIS, C&B, OLS, EDA, KPI, IQR, ANOVA, VIF, RMSE, MAE, MAPE), Danh mục bảng biểu (21 bảng) và Danh mục hình vẽ (9 hình).
+    + Kết cấu nội dung 5 chương hoàn chỉnh, sâu sắc:
+      * **Chương 1: Tổng quan Nghiên cứu:** Bối cảnh bùng nổ dữ liệu lớn trong quản trị nhân sự, tính cấp thiết của bài toán định chuẩn thu nhập và dự báo mức lương, mục tiêu nghiên cứu (chung và 4 mục tiêu cụ thể), câu hỏi nghiên cứu, đối tượng - phạm vi, phương pháp luận và đóng góp thực tiễn của đề tài.
+      * **Chương 2: Khảo sát Hiện trạng & Quy trình Tiền xử lý Dữ liệu:** Phân tích bản chất kinh doanh của tập dữ liệu 100,000 dòng x 20 thuộc tính; bảng từ điển dữ liệu 20 cột (Data Dictionary); ma trận kiểm toán chất lượng dữ liệu ban đầu nhận diện 5 nhóm khuyết tật (tạp chất đơn vị đo, cắt cụt chuỗi, mã lỗi hệ thống sentinel `-1, 9999, 5000`, vi phạm miền giá trị luật lao động, ô khuyết ngụy trang); chi tiết quy trình pipeline 7 bước làm sạch dữ liệu khoa học, đưa tỷ lệ khuyết từ 14.0% (>280,000 ô) về 0.00% tuyệt đối mà vẫn bảo toàn 100% dung lượng mẫu 100,000 bản ghi; giải trình tối ưu hóa bộ nhớ RAM giảm từ 15.3 MB xuống < 4.2 MB (>72.5% RAM).
+      * **Chương 3: Phân tích Khám phá Dữ liệu (EDA) & Định chuẩn Thu nhập Doanh nghiệp:** Khảo sát phân phối mức lương đơn biến ($\mu = \$6,407.81, Median = \$6,500.00, Mode = \$6,600.00, Std = \$1,337.41, IQR = \$1,800.00$); chứng minh khoa học việc không cần biến đổi Logarit do độ lệch chuẩn gốc đối xứng ($Skew = +0.0937$); ma trận tương quan kép Pearson/Spearman chứng minh `Performance_Score` là nhân tố tương quan thực chất duy nhất ($r = +0.4336$); Ma trận định chuẩn thu nhập 9x7 (Salary Benchmarking Matrix) kiểm soát cỡ mẫu $N \ge 909$ nhân sự/phân khúc; kiểm định giả thuyết thống kê sâu sắc (ANOVA $F = 12,954.40$ cho `Job_Title`, $F = 0.5776, p = 0.7972$ cho `Department` chứng minh tính công bằng nội bộ Internal Equity, Kruskal-Wallis $H = 45,779.26$, Levene Test); đúc kết 5 insight quản trị đãi ngộ C&B (Pay-for-Performance tăng đều +$500 USD/bậc KPI, Job-Based Pay Grading, v.v.).
+      * **Chương 4: Xây dựng Mô hình Học máy (Machine Learning) Dự báo Thu nhập:** Phương pháp luận học máy có giám sát; phân tích và chuẩn hóa không gian đặc trưng (Feature Space); thiết kế Pipeline chống rò rỉ dữ liệu (Data Leakage) bằng `ColumnTransformer` (StandardScaler cho biến số, OneHotEncoder cho biến danh mục, Ordinal Encoding cho học vấn); thiết lập công thức và tiêu chí đánh giá mô hình ($R^2$, $RMSE$, $MAE$, $MAPE$); khung bảng đối chiếu thực nghiệm 5 thuật toán hồi quy (OLS, Ridge, Lasso, Decision Tree, Random Forest) và phân tích độ quan trọng của đặc trưng (Feature Importance).
+      * **Chương 5: Kết luận & Khuyến nghị Quản trị Đãi ngộ (C&B):** Tổng kết các phát hiện định lượng; đề xuất hệ thống giải pháp quản trị đãi ngộ 3P (Position - Person - Performance); chính sách minh bạch dải lương và tối ưu hóa quỹ lương; tự đánh giá mức độ hoàn thành, nhận diện các hạn chế nghiên cứu và định hướng phát triển đồ án.
+      * **Tài liệu Tham khảo & Phụ lục:** Trích dẫn chuẩn APA 7th các công trình nghiên cứu và tài liệu chuyên ngành về Data Science, Econometrics và Human Resource Management; phụ lục bảng tra cứu các câu lệnh Python cốt lõi phục vụ bảo vệ.
+  - *Xuất bản trọn bộ 9 biểu đồ thực nghiệm độ phân giải cao 300 DPI:*
+    + Tự động kết xuất và lưu trữ 9 tệp hình ảnh đồ thị khoa học chuẩn in ấn vào thư mục [Tiểu luận/figures/](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/figures/):
+      1. `Hinh_3_1_Ty_le_khuyet_thieu_du_lieu_goc.png`: So sánh tỷ lệ khuyết trực tiếp vs sau lọc mã lỗi trên 20 cột.
+      2. `Hinh_3_2_Phan_phoi_luong_thang_KDE_Boxplot.png`: Đồ thị phân phối mức lương thực tế kết hợp đường cong mật độ KDE và biểu đồ hộp Boxplot.
+      3. `Hinh_3_3_So_sanh_bien_doi_logarit_luong.png`: Đối chứng thực nghiệm phân phối lương gốc ($Skew = +0.0937$) và sau khi lấy Logarit ($Skew = -0.2230$), chứng minh quyết định giữ nguyên thang đo tuyến tính gốc.
+      4. `Hinh_3_4_Co_cau_nhan_su_theo_phong_ban_chuc_danh.png`: Trực quan hóa cơ cấu tỷ trọng nhân sự theo 9 phòng ban và 7 chức danh.
+      5. `Hinh_3_5_Ma_tran_tuong_quan_Pearson_Spearman.png`: Bản đồ nhiệt tương quan kép Pearson và Spearman bóc tách mức độ gắn kết giữa các thuộc tính.
+      6. `Hinh_3_6_So_sanh_luong_theo_chuc_danh_phong_ban.png`: Boxplot đối chiếu thang bậc lương giữa 7 chức danh và 9 phòng ban.
+      7. `Hinh_3_7_Moi_quan_he_luong_voi_KPI_hoc_van_tham_nien.png`: 4 đồ thị thành phần phân tích tác động của điểm KPI, bậc học vấn, thâm niên và giới tính lên mức lương.
+      8. `Hinh_3_8_Heatmap_ma_tran_dinh_chuan_luong_9x7.png`: Heatmap bảng màu `YlGnBu` thể hiện ma trận định chuẩn lương 63 phân khúc kèm dải phân vị Q1 - Q3.
+      9. `Hinh_3_9_Dashboard_dieu_hanh_quan_tri_thu_nhap_300dpi.png`: Tổng hợp ấn phẩm Dashboard điều hành 4 ô đa chiều phục vụ xuất bản.
+    + Nhúng chính xác toàn bộ 9 biểu đồ trên vào đúng các mục nội dung phân tích tương ứng trong tệp Word `BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx`.
+  - *Biên soạn Cẩm nang Hướng dẫn Hoàn thiện & Bảo vệ Đồ án (`DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md`):*
+    + Đánh giá tổng quan tiến độ: 7 hạng mục then chốt đạt 100% chuẩn Gatekeeper Check, xác nhận tính toàn vẹn của tập dữ liệu lớn 100,000 dòng.
+    + Soạn thảo mã nguồn Python mẫu hoàn chỉnh (`mohinh_hoiquy.py` / Cell mẫu) huấn luyện 5 mô hình Machine Learning Scikit-learn (Linear Regression, Ridge, Lasso, Decision Tree, Random Forest) để nhóm sinh viên chạy thực nghiệm lấy các chỉ số $R^2$, $RMSE$, $MAE$, $MAPE$ và Feature Importance điền vào Bảng 4.2 và Bảng 4.3 trong file Word.
+    + Cung cấp hướng dẫn thao tác hoàn thiện thủ công trước khi nộp bài: Cập nhật mục lục tự động bằng phím F9, ký tên cam đoan liêm chính học thuật, và xuất file PDF nghiệm thu đặt tên chuẩn `2521001086_Nhom24_TieuLuan.pdf`.
+    + Đúc kết Bộ 5 câu hỏi trọng điểm và hướng dẫn trả lời vấn đáp trực tiếp (Live Defense) phục vụ cơ chế Smart Cold-Calling và Code Reading của Giảng viên chấm thi (giải trình điền Median, không biến đổi logarit, ý nghĩa ANOVA công bằng nội bộ, xử lý Levene vi phạm bằng Kruskal-Wallis, và quy luật Pay-for-Performance +500 USD/KPI).
+  - Các tệp đã tạo hoặc sửa đổi kèm link Markdown:
+    - [Tiểu luận/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx)
+    - [Tiểu luận/DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md)
+    - [Tiểu luận/figures/](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/figures/)
+    - [Tiểu luận/Nhatkylamviectieuluan.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhatkylamviectieuluan.md)
+- **Tương tác Prompt & Quyết định kỹ thuật:**
+  - *Prompt chiến lược đã thực thi:* "Biên soạn toàn diện và xuất bản tệp Báo cáo Tiểu luận hoàn chỉnh chuẩn học thuật APA 7th dạng Word (.docx) tích hợp đầy đủ 5 chương, các bảng biểu và nhúng toàn bộ 9 hình ảnh phân tích thực nghiệm 300 DPI; đồng thời đánh giá tiến độ đồ án và lập hướng dẫn hoàn thiện các mục cần bổ sung kèm cẩm nang vấn đáp."
+  - *Kinh nghiệm bóc tách code & Mutate/Break:* 
+    + Khi khởi tạo tài liệu Word lớn bằng thư viện `python-docx`, áp dụng các hàm cấu hình XML cấp thấp (`oxml`) để tinh chỉnh chính xác độ rộng lề trang theo cm, thiết lập thuộc tính `cantSplit` và `tblHeader` cho toàn bộ 21 bảng biểu nhằm đảm bảo khi bảng bị ngắt qua trang mới thì dòng tiêu đề bảng sẽ tự động lặp lại và các hàng không bị xé vụn.
+    + Bảo đảm tính liêm chính học thuật: Đánh dấu rõ ràng các vị trí số liệu mô hình học máy bằng ký hiệu `[CẦN BỔ SUNG]` trong Bảng 4.2 và 4.3, không tự ý bịa đặt số liệu mô hình khi chưa chạy thực nghiệm trên máy tính của nhóm sinh viên; đồng thời lập sẵn đoạn script Scikit-learn chuẩn hóa để nhóm chạy và điền số liệu.
+  - *Quyết định kiến trúc:* 
+    1. Chuẩn hóa toàn bộ báo cáo vào một tệp Word duy nhất [Tiểu luận/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx) có thể chỉnh sửa tự do trong Microsoft Word, đáp ứng 100% quy chuẩn định dạng đồ án tốt nghiệp / tiểu luận nghiên cứu của UFM.
+    2. Tách riêng thư mục [Tiểu luận/figures/](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/figures/) chứa 9 ảnh gốc phân giải cao 300 DPI để phục vụ lưu trữ minh chứng nghiên cứu khoa học độc lập.
+- **Tồn đọng & Bước tiếp theo:**
+  - Nhóm sinh viên thực thi script gợi ý tại Mục 3.1 trong [Tiểu luận/DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/DANH_GIA_VA_CAC_MUC_CAN_BO_SUNG.md) để lấy các chỉ số thực tế của 5 mô hình Machine Learning điền vào Bảng 4.2 và Bảng 4.3 trong file Word.
+  - Mở file Word, bấm phím F9 tại trang Mục lục để cập nhật toàn bộ số trang chính xác.
+  - Ký tên vào trang Lời Cam đoan và xuất bản tệp PDF `2521001086_Nhom24_TieuLuan.pdf` sẵn sàng nộp nghiệm thu.
+
+---
+
 ## [2026-11-16 22:45] - Xây Dựng & Tối Ưu Toàn Diện Hệ Thống SALARY ANALYTICS DASHBOARD Bằng Python (dashboard.py)
 - **Môi trường:** Windows, Antigravity IDE, Python 3, Streamlit, Plotly (Express & Graph Objects), Pandas, NumPy
 - **Mục tiêu phiên:** Thiết kế, lập trình và hoàn thiện toàn diện hệ thống Dashboard phân tích tương tác phục vụ báo cáo và bảo vệ đồ án kết thúc học phần "Lập trình Python cho Khoa học Dữ liệu". Đáp ứng chuẩn xác chỉ đạo của Giảng viên và Nhóm sinh viên: **Lập trình và lưu giữ duy nhất tệp mã nguồn Python chuẩn mực `.py` (`dashboard.py`)**, loại bỏ hoàn toàn các giải pháp HTML tĩnh trước đó và không lưu giữ tệp notebook phụ nhằm đảm bảo cấu trúc dự án tinh gọn, tập trung và chuyên nghiệp.
