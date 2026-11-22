@@ -1,8 +1,71 @@
 # Nhật ký Làm việc Dự án
 
 Tệp này tự động lưu vết các phiên làm việc giữa Nhóm sinh viên và Antigravity IDE.
-- **Tên đề tài:** PJ24_Dự báo Mức lương và Định chuẩn Thu nhập Nhân sự Toàn cầu (Global & Business Salary Big Dataset) 
-- **Nhóm sinh viên thực hiện:** 1. Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01), 2. Đỗ Ngọc Liến (MSSV: 2521001071 - Lớp: 25DDS01)
+- **Tên đề tài:** PJ24_Dự báo Mức lương và Định chuẩn Thu nhập Toàn cầu (Global Tech & Business Salary Big Dataset) 
+- **Nhóm sinh viên thực hiện:** 1. Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01 - Mã lớp HP: 2631101190501), 2. Đỗ Ngọc Liến (MSSV: 2521001071 - Lớp: 25DDS01 - Mã lớp HP: 2631101190501)
+- **Đơn vị đào tạo:** Khoa Khoa học Dữ liệu - Trường Đại học Tài chính - Marketing (UFM)
+- **Giảng viên hướng dẫn:** ThS. Trần Mạnh Tường
+
+---
+
+## [2026-11-20 23:10] - Cập Nhật & Ghi Nhận Toàn Diện Các Đoạn Hiệu Chỉnh Của Sinh Viên Trong Báo Cáo Tiểu Luận (.docx) & Tạm Hoãn Đánh Giá Machine Learning
+- **Môi trường:** Windows, Antigravity IDE, Microsoft Word, PowerShell (.NET OpenXML Parser), Git
+- **Mục tiêu phiên:** Rà soát, đối chiếu và ghi nhận toàn diện các nội dung, đoạn văn và cấu trúc đã được sinh viên trực tiếp hiệu chỉnh, hoàn thiện trong tệp báo cáo tiểu luận Microsoft Word chính thức (`BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx`). Đồng thời tuân thủ chỉ đạo của sinh viên: giữ nguyên hiện trạng phần đánh giá Machine Learning (tạm thời để đó, không can thiệp hay ép buộc chạy số liệu thực nghiệm mô hình do sinh viên chưa quyết định có giữ lại trong bản nộp cuối hay không).
+- **Nội dung đã hoàn thành & Chi tiết các đoạn hiệu chỉnh:**
+  - *Hiệu chỉnh Trang bìa và Thông tin Hành chính Học thuật:*
+    + Cập nhật tên đơn vị đào tạo: Chuẩn hóa thành `KHOA KHOA HỌC DỮ LIỆU` (Trường Đại học Tài chính – Marketing).
+    + Chuẩn hóa tên đề tài: `ĐỒ ÁN KTHP LẬP TRÌNH PYTHON CHO KHOA HỌC DỮ LIỆU - ĐỀ TÀI: DỰ BÁO MỨC LƯƠNG VÀ ĐỊNH CHUẨN THU NHẬP TOÀN CẦU (GLOBAL TECH & BUSINESS SALARY BIG DATASET)`.
+    + Bổ sung mã lớp học phần chính thức: `2631101190501` (Lớp sinh viên: 25DDS01).
+    + Thông tin sinh viên thực hiện: Hồ Thị Hoài Ny (MSSV: 2521001086) và Đỗ Ngọc Liến (MSSV: 2521001071); Giảng viên hướng dẫn: ThS. Trần Mạnh Tường.
+  - *Viết lại Lời Cam Đoan & Lời Cảm Ơn chuẩn mực học thuật sinh viên:*
+    + Lời cam đoan: Viết lại với giọng văn chân thực, khiêm tốn, trung thực của sinh viên; cam kết báo cáo là kết quả thực hiện độc lập dưới sự hướng dẫn của Thầy ThS. Trần Mạnh Tường; số liệu và hình ảnh được xây dựng trung thực từ tập dữ liệu nghiên cứu và thực nghiệm Python; chủ động nhìn nhận những thiếu sót do giới hạn về mặt thời gian và kinh nghiệm nghiên cứu.
+    + Lời cảm ơn: Bày tỏ tri ân sâu sắc và chân thành đến Thầy ThS. Trần Mạnh Tường qua 10 Session học tập sôi nổi; cảm ơn Thầy đã rèn luyện tư duy giải quyết vấn đề dựa trên dữ liệu, kết hợp giữa lập trình thực chiến, bản chất kinh tế của dữ liệu và ứng dụng AI có trách nhiệm.
+    + Cập nhật tự động số trang thực tế tại Mục lục, Danh mục Bảng biểu (12 bảng chính) và Danh mục Hình vẽ (9 hình 300 DPI) từ Trang 1 đến Trang 65.
+  - *Mở rộng và Hoàn thiện Chương 1 (Tổng quan Đề tài và Mục tiêu Nghiên cứu):*
+    + Phát triển toàn diện từ đề cương ban đầu thành 41 đoạn văn học thuật mạch lạc và sâu sắc.
+    + Bổ sung bối cảnh nền kinh tế tri thức, sự biến động của thị trường lao động toàn cầu dưới tác động chuyển đổi số và vai trò chiến lược của Quản trị Tiền lương & Đãi ngộ (C&B).
+    + Thiết lập hệ thống 5 câu hỏi nghiên cứu cụ thể gắn liền bài toán kinh doanh với năng lực khai thác dữ liệu bằng Python (kiểm toán chất lượng dữ liệu, đặc điểm phân phối lương, mối liên hệ đa biến, kiểm định thống kê sự khác biệt giữa các nhóm, và phương pháp Pivot Table xây dựng ma trận định chuẩn).
+    + Xác lập cụ thể Mục tiêu tổng quát, 4 Mục tiêu cụ thể, Khách thể nghiên cứu (100.000 dòng quan sát x 20 thuộc tính) và nhận diện thẳng thắn các giới hạn về phạm vi (thiếu yếu tố địa lý và thị trường vĩ mô).
+  - *Bổ sung Cơ sở Lý thuyết Chuyên ngành Vững chắc tại Chương 2:*
+    + Đào sâu 5 lý thuyết kinh tế học lao động và quản trị nhân sự hiện đại:
+      1. Mô hình Đãi ngộ Tổng thể (Total Rewards Model - WorldatWork, 2015): Định vị biến mục tiêu `Monthly_Salary` là tiền lương cơ bản cố định cốt lõi.
+      2. Mô hình Trả lương 3P (Position - Person - Performance): Gắn P1 với `Job_Title`, P2 với `Education_Level`, `Years_At_Company`, `Training_Hours`, P3 với `Performance_Score`; đồng thời chú thích cẩn trọng về việc các biến dữ liệu chỉ mang tính chất tham chiếu định hướng, không đại diện toàn bộ hệ thống 3P.
+      3. Thuyết Công bằng của John Stacey Adams (Equity Theory, 1965): Phân tích tính công bằng nội bộ giữa các khối phòng ban và tính công bằng cá nhân theo hiệu suất đóng góp.
+      4. Thuyết Kỳ vọng của Victor Vroom (Expectancy Theory): Luận giải tính minh bạch trong việc gắn kết giữa nỗ lực cá nhân, điểm đánh giá hiệu suất (KPI) và bước nhảy thu nhập.
+      5. Hàm Thu nhập Mincer (Mincerian Earnings Function, 1974): Đặt nền móng kinh tế lượng cho việc kiểm tra hàm logarit cũng như đánh giá tác động của học vấn và thâm niên.
+    + Hệ thống hóa Quy trình nghiên cứu dữ liệu (CRISP-DM / Data Science Workflow) và các phương pháp thống kê, kiểm định giả thuyết (ANOVA, Kruskal-Wallis, Levene, Spearman).
+  - *Hiệu chỉnh Phân tích Khám phá Dữ liệu (EDA) & Định chuẩn Thu nhập tại Chương 3:*
+    + Rà soát và hoàn thiện bảng từ điển dữ liệu 20 cột, ma trận kiểm toán lỗi dữ liệu bẩn, quy trình pipeline 7 bước tiền xử lý trong `xulydulieu.ipynb`, bảng đối chiếu dữ liệu thô và dữ liệu sạch.
+    + Chuẩn hóa phân tích phân phối lương thực tế ($\mu = \$6,407.81, Median = \$6,500.00, Skew = +0.0937$), bảo vệ luận điểm khoa học giữ nguyên thang đo tuyến tính không lấy logarit.
+    + Điều chỉnh các nhận định phân tích: Làm mềm và chính xác hóa kết luận về cơ chế Pay-for-Performance (+500 USD/bậc KPI) thành góc nhìn tham chiếu kinh tế học kết hợp chức danh và năng lực, tránh đưa ra các khẳng định cơ học tuyệt đối.
+    + Trình bày Ma trận định chuẩn lương trung vị 9x7 (Bảng 3.8) kèm Ma trận kiểm soát quy mô mẫu $N \ge 909$ quan sát/ô (Bảng 3.9).
+    + Tổng hợp 5 Insight định lượng C&B (Bảng 3.10), Bảng tra cứu 13 câu lệnh/hàm Python cốt lõi (Bảng 3.11), và Bảng tổng hợp kết quả kiểm định giả thuyết (Bảng 3.12: ANOVA $F = 12,954.40$ cho chức danh, $F = 0.58, p = 0.797$ cho phòng ban).
+  - *Hiện trạng Chương 4 (Mô hình Machine Learning) & Ghi nhận Quyết định Kỹ thuật:*
+    + Giữ nguyên toàn bộ khung phương pháp luận: Xác định biến mục tiêu `Monthly_Salary`, không gian đặc trưng $X$ gồm 14 thuộc tính, kỹ thuật loại trừ `Employee_ID` và biến hậu nghiệm `Resigned` chống rò rỉ dữ liệu (Data Leakage), kỹ thuật chuẩn hóa Z-score, One-Hot Encoding và Ordinal Mapping.
+    + Trình bày cơ sở lý thuyết của 5 thuật toán hồi quy (OLS, Ridge, Lasso, Decision Tree, Random Forest) và 4 chỉ số đo lường hiệu năng ($R^2$, $RMSE$, $MAE$, $MAPE$).
+    + **Xử lý theo chỉ đạo của sinh viên đối với phần đánh giá thực nghiệm Machine Learning:** Tạm thời để nguyên trạng phần đánh giá chạy mô hình (chưa điền/chưa chốt số liệu thực nghiệm vào Bảng 4.2 và Bảng 4.3). Nhóm sinh viên ghi nhận lý do: đang cân nhắc việc có giữ lại phân hệ Machine Learning trong bản nộp cuối hay chỉ tập trung hoàn toàn vào Thống kê mô tả - Khám phá dữ liệu EDA - Định chuẩn lương chuyên sâu. Việc để ngỏ này đảm bảo tính liêm chính học thuật, tránh tạo ra số liệu khi chưa có quyết định cuối cùng.
+  - *Hoàn thiện Khuyến nghị Quản trị C&B Chương 5:*
+    + Đề xuất 4 Trụ cột Chiến lược Đãi ngộ C&B mang tính thực tiễn cao:
+      1. Trụ cột 1: Chuẩn hóa Thang bảng lương theo Cấp bậc Chức danh (Job-Based Grading).
+      2. Trụ cột 2: Thể chế hóa Chính sách Thù lao theo Hiệu quả Thực thi (Pay-for-Performance) linh hoạt.
+      3. Trụ cột 3: Tái cơ cấu Quỹ Đãi ngộ Biến đổi và Phụ cấp Thâm niên (tách bạch lương cố định và biến đổi; đãi ngộ thâm niên qua phúc lợi linh hoạt).
+      4. Trụ cột 4: Triển khai Web Dashboard (`dashboard.py`) giám sát công bằng nội bộ thời gian thực và kiểm toán định kỳ.
+    + Xây dựng Lộ trình triển khai 3 giai đoạn trong 12 tháng (Bảng 5.1).
+    + Bổ sung phân tích thẳng thắn về Giới hạn dữ liệu và Đạo đức Dữ liệu / Trách nhiệm Ứng dụng AI trong Quản trị Nhân sự (bảo đảm quyền giải trình, phòng chống thiên vị thuật toán).
+  - *Tinh giản Phụ lục Báo cáo:*
+    + Loại bỏ phần mã nguồn thô hàng ngàn dòng gây phình tài liệu trước đây; quy về 2 phụ lục tham chiếu chuẩn mực: `Phụ lục A: Toàn văn mã nguồn Python sạch theo chuẩn PEP 8` và `Phụ lục B: Nhật ký làm việc với Antigravity IDE (Trích xuất từ tệp Nhatkylamviectieuluan.md)`.
+  - Các tệp đã tạo hoặc sửa đổi kèm link Markdown:
+    - [Tiểu luận/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx)
+    - [Tiểu luận/Nhatkylamviectieuluan.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhatkylamviectieuluan.md)
+- **Tương tác Prompt & Quyết định kỹ thuật:**
+  - *Prompt chiến lược đã thực thi:* "đọc lại bản báo có tiểu luận hoàn chỉnh mới được tôi chỉnh sửa, ghi vào nhật ký làm việc mấy đoạn đó, còn phần đánh giá để chạy machine learning để đó vì tôi ko chắc mình sẽ giữ"
+  - *Quyết định kiến trúc & Liêm chính học thuật:*
+    1. Tôn trọng tối đa các chỉnh sửa mang tính cá nhân và văn phong sinh viên trong tệp [Tiểu luận/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/BAO_CAO_TIEU_LUAN_HOAN_CHINH.docx).
+    2. Tuyệt đối không can thiệp, không tự ý chạy hay điền khống số liệu vào phần đánh giá Machine Learning khi sinh viên chưa quyết định giữ lại nội dung này.
+    3. Cập nhật và lưu vết đầy đủ tiến trình vào tệp [Tiểu luận/Nhatkylamviectieuluan.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhatkylamviectieuluan.md) để đảm bảo tính minh bạch học thuật tuyệt đối cho đồ án.
+- **Tồn đọng & Bước tiếp theo:**
+  - Nhóm sinh viên đưa ra quyết định cuối cùng về việc: (A) Giữ lại phân hệ Machine Learning (chạy script Scikit-learn để lấy số liệu điền vào Bảng 4.2 và 4.3); hoặc (B) Lược bỏ Chương 4 để tập trung toàn bộ trọng tâm vào Thống kê mô tả, EDA, Kiểm định thống kê và Ma trận định chuẩn thu nhập 9x7.
+  - Sau khi chốt quyết định về Chương 4, thực hiện ký tên điện tử vào trang Lời Cam Đoan và xuất bản tệp PDF nghiệm thu `2521001086_Nhom24_TieuLuan.pdf`.
 
 ---
 
