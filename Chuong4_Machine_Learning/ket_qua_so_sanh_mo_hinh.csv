@@ -1,0 +1,4 @@
+﻿Mô hình,R² Score,RMSE (USD),MAE (USD),MAPE (%)
+Linear Regression,0.6348,809.16,564.16,9.22
+Ridge Regression,0.6348,809.16,564.18,9.22
+Random Forest,0.6192,826.32,605.14,9.95
