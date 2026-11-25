@@ -15,8 +15,8 @@ Bất cứ khi nào người dùng hoặc AI thực hiện bất kỳ thao tác 
 
 ## 2. Tệp Nhật Ký Mục Tiêu
 
-- Tệp nhật ký chính thức: [Tiểu luận/0_Nhật kí làm việc.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/0_Nh%E1%BA%ADt%20k%C3%AD%20l%C3%A0m%20vi%E1%BB%87c.md)
-- Tệp nhật ký tổng thể (đồng bộ tùy chọn khi có mốc quan trọng): [skills/0_Nhật kí làm việc.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/skills/0_Nh%E1%BA%ADt%20k%C3%AD%20l%C3%A0m%20vi%E1%BB%87c.md)
+- Tệp nhật ký chính thức: [Tiểu luận/Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md)
+- Tệp nhật ký tổng thể (đồng bộ tùy chọn khi có mốc quan trọng): [skills/Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/skills/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md)
 
 ---
 
