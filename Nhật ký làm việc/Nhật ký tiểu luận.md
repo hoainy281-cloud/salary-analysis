@@ -8,6 +8,30 @@ Tệp này tự động lưu vết các phiên làm việc giữa Nhóm sinh vi�
 
 ---
 
+## [2026-11-26 23:48] - Tổng Hợp Tệp Toàn Bộ Mã Nguồn Tiểu Luận Chuẩn Mẫu Nộp Bài (Toàn bộ mã nguồn.md)
+- **Thời gian thực hiện:** 23:45 – 23:49 (26/11/2026)
+- **Môi trường:** Windows, Antigravity IDE, PowerShell, Git
+- **Người thực hiện:** Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01), Đỗ Ngọc Liến (MSSV: 2521001071 - Lớp: 25DDS01)
+- **Mục tiêu phiên:**
+  - Tổng hợp toàn bộ mã nguồn phục vụ bài tiểu luận PRJ-24 từ thư mục `Tiểu luận/` vào một tệp Markdown duy nhất [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md) theo đúng cấu trúc và quy chuẩn trình bày của biểu mẫu tham khảo (không kèm cột người viết theo yêu cầu).
+  - Cập nhật nhật ký làm việc vào [Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md).
+- **Các tệp tác động & tạo mới:**
+  - [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md) (tạo mới: 14 tệp mã nguồn, tổng 3.104 dòng, dung lượng 192.840 byte).
+  - [Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md) (cập nhật phiên làm việc ngày 26/11/2026).
+- **Nội dung & Kết quả đạt được:**
+  - *Rà soát và phân loại 14 tệp mã nguồn trực tiếp từ thư mục dự án:*
+    + **Phần 1 (Chương 3 – Kiểm toán, làm sạch, EDA và Dashboard):** Gồm `bao_cao_du_lieu_pythonkhdl.ipynb` (74 dòng mã), `xulydulieu.ipynb` (272 dòng mã), `trucquanhoa.ipynb` (552 dòng mã) và `dashboard.py` (1.180 dòng).
+    + **Phần 2 (Gói `sklearn` nội bộ tương thích API):** Gồm 8 mô-đun tại `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/`: `__init__.py` (1 dòng), `preprocessing.py` (138 dòng), `compose.py` (50 dòng), `pipeline.py` (35 dòng), `model_selection.py` (31 dòng), `linear_model.py` (61 dòng), `ensemble.py` (107 dòng) và `metrics.py` (30 dòng).
+    + **Phần 3 (Chương 4 – Thực nghiệm và giải trình ML):** Gồm `execute_experiments.py` (307 dòng) và `mo_hinh_ml_chuong4.ipynb` (266 dòng mã).
+  - *Chuẩn hóa định dạng theo đúng mẫu tham khảo:*
+    + Đầy đủ phần mở đầu thông tin đề tài PRJ-24, Nhóm 24, Giảng viên hướng dẫn, `Cách đọc tệp này`, `Môi trường và thứ tự chạy` và `Bảng tổng quan` (lược bỏ cột người viết theo đúng yêu cầu).
+    + Mỗi tệp đều có khung ghi chú chuẩn (Vai trò, Mục trong bài, Đầu vào → đầu ra, Hàm/lớp chính kèm số dòng, Ghi chú, tổng số dòng và SHA-256 12 ký tự đầu đối chiếu nguyên vẹn với tệp gốc) và đánh số dòng `số | mã` căn lề đồng bộ.
+- **Quyết định kỹ thuật & Bước tiếp theo:**
+  - *Quyết định kỹ thuật:* Đối với 4 sổ tay Jupyter (`.ipynb`), mã Python trong toàn bộ các ô `code` được trích xuất nguyên văn theo đúng thứ tự chạy (ngăn cách bằng `# %% [Cell X]`) nhằm tránh chuỗi ảnh base64 đầu ra làm phình tệp; giá trị SHA-256 vẫn tính trực tiếp trên tệp `.ipynb` gốc trong workspace để bảo toàn đối chiếu.
+  - *Bước tiếp theo:* Kiểm tra lại [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md) và đóng gói cùng [Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan.docx) để nộp bài.
+
+---
+
 ## [2026-11-26 23:25] - Biên Tập, Cô Đọng Văn Phong Học Thuật Báo Cáo Tiểu Luận (Nhom24_TieuLuan.docx) & Chuẩn Hóa Cấu Trúc Thư Mục Dự Án
 - **Thời gian thực hiện:** 20:30 – 23:26 (26/11/2026)
 - **Môi trường:** Windows, Antigravity IDE, Microsoft Word, PowerShell (.NET OpenXML Parser), Python, Git
