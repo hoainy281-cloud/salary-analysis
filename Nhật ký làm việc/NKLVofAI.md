@@ -28,7 +28,7 @@ Bất cứ khi nào người dùng hoặc AI thực hiện bất kỳ thao tác 
    - **Thông tin đầu mục:**
      - `- **Thời gian thực hiện:** [HH:MM – HH:MM (DD/MM/YYYY)]`
      - `- **Môi trường:** Windows, Antigravity IDE, Python 3, Pandas, NumPy, Quarto...`
-     - `- **Người thực hiện:** Hồ Thị Hoài Ny (MSSV: 242521001086 - Lớp: 25DDS01)`
+     - `- **Người thực hiện:** Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01) Đỗ Ngọc Liến: (MSSV: 2521001071 - Lớp: 25DDS01)`
    - **Phần 1. Mục Tiêu Phiên Làm Việc:** Liệt kê các mục tiêu cụ thể bằng gạch đầu dòng.
    - **Phần 2. Các Tệp Tác Động & Tạo Mới:** Sử dụng link markdown tuyệt đối với cú pháp `[tên_file](file:///đường_dẫn)`.
    - **Phần 3. Nội Dung & Kết Quả Đạt Được:**
