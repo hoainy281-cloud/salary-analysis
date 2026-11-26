@@ -8,6 +8,47 @@ Tệp này tự động lưu vết các phiên làm việc giữa Nhóm sinh vi�
 
 ---
 
+## [2026-11-26 23:25] - Biên Tập, Cô Đọng Văn Phong Học Thuật Báo Cáo Tiểu Luận (Nhom24_TieuLuan.docx) & Chuẩn Hóa Cấu Trúc Thư Mục Dự Án
+- **Thời gian thực hiện:** 20:30 – 23:26 (26/11/2026)
+- **Môi trường:** Windows, Antigravity IDE, Microsoft Word, PowerShell (.NET OpenXML Parser), Python, Git
+- **Người thực hiện:** Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01), Đỗ Ngọc Liến (MSSV: 2521001071 - Lớp: 25DDS01)
+- **Mục tiêu phiên:**
+  - Rà soát, biên tập và cô đọng lại văn phong học thuật xuyên suốt các Chương 1, 2, 3, 4, 5 trong tệp báo cáo chính thức [Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan.docx), hướng tới sự khách quan, súc tích và thận trọng trong diễn giải thống kê.
+  - Chuẩn hóa lại toàn bộ cấu trúc thư mục dự án theo từng chương và nhóm tài nguyên để sẵn sàng cho bước nghiệm thu, nộp bài.
+- **Các tệp tác động & tổ chức lại:**
+  - [Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan.docx) (hợp nhất làm bản báo cáo chính thức duy nhất).
+  - [Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Ch%C6%B0%C6%A1ng%203_THU%20TH%E1%BA%ACP%2C%20GH%C3%89P%20N%E1%BB%90I%20V%C3%80%20PH%C3%82N%20T%C3%8DCH%20KH%C3%81M%20PH%C3%81%20D%E1%BB%AE%20LI%E1%BB%86U%20%28EDA%29) (gồm `bao_cao_du_lieu_pythonkhdl.ipynb`, `xulydulieu.ipynb`, `trucquanhoa.ipynb`, `data_pythonkhdl_cleaned_phase.csv`, `dashboard.py` và `figures/`).
+  - [Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Ch%C6%B0%C6%A1ng%204_X%C3%82Y%20D%E1%BB%B0NG%20M%C3%94%20H%C3%8CNH%20V%C3%80%20%C4%90%C3%81NH%20GI%C3%81%20HI%E1%BB%86U%20N%C4%82NG) (bổ sung `execute_experiments.py` cùng toàn bộ kết quả thực nghiệm ML và biểu đồ 300 DPI).
+  - [Dữ liệu/data pythonkhdl.csv](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/D%E1%BB%AF%20li%E1%BB%87u/data%20pythonkhdl.csv) và [Nhật ký làm việc/Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md).
+- **Nội dung đã hoàn thành:**
+  - *Biên tập Chương 1 (Mục 1.1 – Bối cảnh nghiên cứu và Lý do chọn đề tài):*
+    + Cô đọng 4 đoạn mở đầu thành 3 đoạn mạch lạc, súc tích; loại bỏ các cụm từ mang tính khẩu hiệu, làm rõ động lực thực tiễn về quản trị C&B trên bộ dữ liệu 100.000 bản ghi nhân sự (mã đề tài PRJ-24) bằng Python.
+  - *Chuẩn hóa Chương 2 (Cơ sở lý thuyết và Phương pháp nghiên cứu):*
+    + Viết lại Mục 2.1 theo giọng văn chuẩn mực, khách quan cho cả 5 nền tảng lý thuyết (Total Rewards Model của WorldatWork 2015, Mô hình trả lương 3P, Thuyết Công bằng của Adams 1965, Thuyết Kỳ vọng của Vroom 1964, Hàm thu nhập Mincer 1974); nhấn mạnh tính tham chiếu định hướng do bộ dữ liệu chỉ phản ánh lương cơ bản (`Monthly_Salary`) và một phần cấu phần 3P.
+    + Rút gọn Mục 2.2 (Tổng quan nghiên cứu thực nghiệm trước đây) theo hướng tiếp cận People Analytics và hệ thống ngạch bậc lương.
+    + Tái cấu trúc phần cuối Quy trình nghiên cứu (Mục 2.3) thành 7 giai đoạn rõ ràng, tách bạch Giai đoạn 5 (Kiểm định thống kê và ma trận định chuẩn), Giai đoạn 6 (Xây dựng, đánh giá mô hình dự báo qua $R^2$, $MAE$, $RMSE$, $MAPE$ và độ quan trọng đặc trưng) và Giai đoạn 7 (Tổng hợp kết quả và đề xuất).
+    + Tinh giản Mục 2.4 (Thống kê mô tả 5 số/IQR, Skewness/Kurtosis, Pearson/Spearman, Levene, One-Way ANOVA, Kruskal-Wallis, `groupby()` và `pivot_table()` theo trung vị) và bổ sung phần giới thiệu thư viện **Scikit-learn (`sklearn`)** cho Chương 4 tại Mục 2.5 (`ColumnTransformer`, `OneHotEncoder`, `OrdinalEncoder`, `StandardScaler`, `LinearRegression`, `Ridge`, `RandomForestRegressor`).
+  - *Tinh gọn và chuẩn hóa Chương 3 (Thu thập, ghép nối và EDA):*
+    + Tối ưu **Bảng 3.1 (Từ điển dữ liệu 20 thuộc tính)** từ 7 cột xuống còn 6 cột gọn rõ (`STT`, `Tên Thuộc Tính`, `Tên Tiếng Việt`, `Kiểu`, `Ý Nghĩa Kinh Doanh`, `Miền Giá Trị Hợp Lệ`).
+    + Biên tập lại Mục 3.3.2 (5 nhóm sai lệch dữ liệu gốc) và Mục 3.3.3 (quy trình 7 bước làm sạch tự động trong `xulydulieu.ipynb`) theo văn phong kỹ thuật trực diện, bỏ các diễn đạt cường điệu.
+    + Chuyển đổi Mục 3.5.4 (5 phát hiện định lượng chính về C&B) từ cấu trúc bảng lớn sang 5 luận điểm trình bày mạch lạc kèm kết luận tổng hợp, giữ tính thận trọng thống kê (ANOVA chức danh $F = 12.954,40; p < 0,001$; phòng ban $F = 0,5776; p = 0,7972$; hiệu suất $r = 0,4336$; thâm niên $r = 0,0008$; thăng chức $r = 0,0045$ và giờ làm thêm $r = 0,0015$).
+  - *Rà soát Chương 4 & Hoàn thiện Chương 5, Phụ lục:*
+    + Rà soát định dạng và căn chỉnh trình bày phần thực nghiệm Machine Learning ở Chương 4 (giữ nguyên toàn bộ số liệu thực nghiệm từ `mo_hinh_ml_chuong4.ipynb`).
+    + Viết lại Mục 5.1 (4 Trụ cột giải pháp quản trị C&B) theo hướng ngắn gọn, thực tế và cân nhắc đa yếu tố (tránh suy diễn KPI là yếu tố duy nhất quyết định mức lương; tách bạch lương cố định với đãi ngộ biến đổi; triển khai Dashboard giám sát nội bộ).
+    + Loại bỏ phần khung Phụ lục A, Phụ lục B trống ở cuối tài liệu để báo cáo hoàn chỉnh và đồng nhất.
+- **Tương tác Prompt & Quyết định kỹ thuật:**
+  - *Prompt chiến lược đã thực thi:* "Rà soát và biên tập lại toàn bộ văn phong học thuật trong `Nhom24_TieuLuan.docx` theo hướng súc tích, khách quan, thận trọng về mặt thống kê; đồng thời chuẩn hóa cấu trúc thư mục theo từng chương."
+  - *Quyết định kỹ thuật & Liêm chính học thuật:*
+    1. Chuyển toàn bộ các nhận định ở Chương 2, Chương 3 và Chương 5 từ giọng văn khẳng định tuyệt đối sang lập luận khoa học có chừng mực, phản ánh đúng giới hạn dữ liệu (lương cơ bản `Monthly_Salary`, chưa bao gồm thưởng và phúc lợi).
+    2. Giữ nguyên 100% các chỉ số thống kê và kết quả thực nghiệm Machine Learning Chương 4 đã kiểm chứng từ mã nguồn.
+    3. Quy hoạch dự án thành 4 thư mục chuyên biệt (`Dữ liệu`, `Nhật ký làm việc`, `Chương 3_...`, `Chương 4_...`) giúp tách bạch dữ liệu gốc, mã nguồn EDA, thực nghiệm ML và hồ sơ nhật ký.
+- **Tồn đọng & Bước tiếp theo:**
+  - Mở [Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/nycode/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan.docx), nhấn `Ctrl + A` rồi `F9` để cập nhật lại toàn bộ số trang Mục lục, Danh mục Bảng biểu (do số lượng trang và bảng biểu đã thay đổi sau khi biên tập).
+  - Kiểm tra lại đường dẫn đọc CSV trong `execute_experiments.py` nếu cần chạy lại thực nghiệm trong cấu trúc thư mục mới.
+  - Ký tên trang Lời Cam Đoan và xuất bản tệp PDF cuối cùng để nộp đồ án.
+
+---
+
 ## [2026-11-25 23:15] - Triển Khai Toàn Diện Pipeline Machine Learning, Xuất Bản Ấn Phẩm Đồ Họa 300 DPI & Hoàn Thiện Chương 4 Trong Báo Cáo Tiểu Luận (.docx)
 - **Môi trường:** Windows, Antigravity IDE, Python 3.14.7, Scikit-learn (Pipeline, ColumnTransformer), Pandas, NumPy, Matplotlib, Seaborn, python-docx, Jupyter Notebook
 - **Mục tiêu phiên:** Trực tiếp xây dựng, thực thi và hoàn thiện toàn bộ phân hệ Machine Learning cho đề tài PRJ-24 ("Dự báo Mức lương và Định chuẩn Thu nhập Toàn cầu"); đóng gói Pipeline tiền xử lý chống rò rỉ dữ liệu (ColumnTransformer); huấn luyện và đánh giá 3 mô hình hồi quy (Linear Regression, Ridge Regression, Random Forest Regressor); trích xuất Feature Importance (MDI); xuất bản 4 biểu đồ 300 DPI; tạo notebook hoàn chỉnh `mo_hinh_ml_chuong4.ipynb`, báo cáo `bao_cao_ket_qua_chuong4.md` / `.docx`, và cập nhật trực tiếp nội dung hoàn chỉnh Chương 4 vào `2521001086_Nhom24_TieuLuan(+c4).docx`.
