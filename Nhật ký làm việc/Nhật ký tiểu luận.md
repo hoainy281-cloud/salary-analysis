@@ -8,6 +8,41 @@ Tệp này tự động lưu vết các phiên làm việc giữa Nhóm sinh vi�
 
 ---
 
+## [2026-11-28 21:15] - Tái Cấu Trúc Thư Mục Nộp Bài, Bổ Sung Notebook Tối Ưu Bộ Nhớ (3_2_3_toi_uu_bo_nho.ipynb) & Cập Nhật Toàn Bộ Mã Nguồn
+- **Thời gian thực hiện:** 21:00 – 21:20 (28/11/2026)
+- **Môi trường:** Windows, Antigravity IDE, Python 3.14.7, Jupyter Notebook, PowerShell, Git
+- **Người thực hiện:** Hồ Thị Hoài Ny (MSSV: 2521001086 - Lớp: 25DDS01) Đỗ Ngọc Liến: (MSSV: 2521001071 - Lớp: 25DDS01)
+- **Mục tiêu phiên:**
+  - Rà soát, đối chiếu toàn bộ thay đổi cấu trúc thư mục và tệp tin trong dự án `Tiểu luận/` so với phiên làm việc trước (ngày 26/11/2026).
+  - Cập nhật bổ sung mã nguồn từ tệp mới [3_2_3_toi_uu_bo_nho.ipynb](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/S%E1%BA%A3n%20ph%E1%BA%A9m%20th%E1%BB%B1c%20hi%E1%BB%87n/3_2_3_toi_uu_bo_nho.ipynb) vào [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/M%C3%A3%20ngu%E1%BB%93n/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md).
+  - Ghi nhận nhật ký làm việc phiên kế tiếp vào [Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md).
+- **Các tệp tác động & tạo mới:**
+  - [3_2_3_toi_uu_bo_nho.ipynb](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/S%E1%BA%A3n%20ph%E1%BA%A9m%20th%E1%BB%B1c%20hi%E1%BB%87n/3_2_3_toi_uu_bo_nho.ipynb) (bổ sung mới trong thư mục `Sản phẩm thực hiện/`).
+  - [2521001086_Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan/2521001086_Nhom24_TieuLuan.docx) (tệp báo cáo chính thức thay thế cho `Nhom24_TieuLuan.docx`, `Nhom24_TieuLuan.pdf` và `nhom24_tieuluan.qmd` của phiên trước).
+  - [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/M%C3%A3%20ngu%E1%BB%93n/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md) (cập nhật còn 5 tệp thuộc `Sản phẩm thực hiện/`, tổng 2.159 dòng, bổ sung mục 5 cho `3_2_3_toi_uu_bo_nho.ipynb`).
+  - [Nhật ký tiểu luận.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nh%E1%BA%ADt%20k%C3%BD%20ti%E1%BB%83u%20lu%E1%BA%ADn.md) (cập nhật phiên làm việc ngày 28/11/2026).
+- **Nội dung & Kết quả đạt được:**
+  - *Đối chiếu thay đổi cấu trúc thư mục và báo cáo so với phiên trước (26/11/2026):*
+    + Toàn bộ mã nguồn và biểu đồ Chương 3 (`bao_cao_du_lieu_pythonkhdl.ipynb`, `xulydulieu.ipynb`, `trucquanhoa.ipynb`, `dashboard.py` và thư mục `figures/` gồm 9 biểu đồ 300 DPI) được quy hoạch từ `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/` sang thư mục mới `Sản phẩm thực hiện/`.
+    + Tệp dữ liệu đã làm sạch [data_pythonkhdl_cleaned_phase.csv](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/D%E1%BB%AF%20li%E1%BB%87u/data_pythonkhdl_cleaned_phase.csv) được chuyển vào thư mục `Dữ liệu/` nằm cùng tệp dữ liệu gốc [data pythonkhdl.csv](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/D%E1%BB%AF%20li%E1%BB%87u/data%20pythonkhdl.csv).
+    + Thư mục `Mã nguồn/` được thiết lập riêng để lưu trữ [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/M%C3%A3%20ngu%E1%BB%93n/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md).
+    + Loại bỏ toàn bộ thư mục `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/` (gồm gói `sklearn/` nội bộ, `execute_experiments.py`, `mo_hinh_ml_chuong4.ipynb`, biểu đồ và CSV kết quả ML) khỏi cây thư mục nộp bài.
+    + Tinh gọn và chuẩn hóa báo cáo [2521001086_Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan/2521001086_Nhom24_TieuLuan.docx) từ 5 chương xuống còn **4 chương** (Chương 1 Tổng quan với 6 mục tiêu cụ thể ở Mục 1.3.2; Chương 2 Cơ sở lý thuyết & Phương pháp, lược bỏ `sklearn` ở Mục 2.5; Chương 3 Thu thập, ghép nối & EDA bổ sung Mục 3.2.1–3.2.3 cùng Bảng 3.2; Chương 4 Khuyến nghị quản trị & Kết luận), tổng cộng 13 bảng Chương 3, Bảng 4.1 và 9 hình vẽ (`Hình 3.1` – `Hình 3.9`).
+  - *Phân tích và tích hợp notebook mới `3_2_3_toi_uu_bo_nho.ipynb` (Mục 3.2.3):*
+    + Đọc dữ liệu sạch `data_pythonkhdl_cleaned_phase.csv` (100.000 dòng × 20 cột) thông qua hộp thoại `tkinter.filedialog` và ghi nhận dung lượng bộ nhớ ban đầu bằng `df.memory_usage(deep=True).sum()` đạt **18,41 MB**.
+    + Thực hiện tối ưu trên bản sao `df_memory`: chuyển 4 thuộc tính phân loại (`Department`, `Gender`, `Job_Title`, `Education_Level`) sang kiểu `category` và thu gọn các cột `int64` bằng `pd.to_numeric(..., downcast='integer')` (đưa `Employee_ID` về `int32` và 8 cột còn lại về `int8`).
+    + Kết quả thực thi giảm dung lượng bộ nhớ từ **18,41 MB** xuống **7,15 MB**, tiết kiệm **11,26 MB** (tương đương tỷ lệ giảm **61,15%**), giữ nguyên kích thước `(100000, 20)`.
+  - *Cập nhật [Toàn bộ mã nguồn.md](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/M%C3%A3%20ngu%E1%BB%93n/To%C3%A0n%20b%E1%BB%99%20m%C3%A3%20ngu%E1%BB%93n.md):*
+    + Loại bỏ 10 tệp mã nguồn Chương 4 đã xóa khỏi dự án, đồng bộ đường dẫn sang `Sản phẩm thực hiện/` và cập nhật SHA-256 mới của `xulydulieu.ipynb` (`352ecf0b1491`).
+    + Bổ sung mục `5.` trích xuất nguyên văn 5 ô mã nguồn (`Cell 3, 5, 7, 9, 11`, tổng 81 dòng kèm nhãn `# %% [Cell X]` và SHA-256 `3edb5d9049f1`) của `3_2_3_toi_uu_bo_nho.ipynb`, hoàn thiện tổng quy mô còn **5 tệp** (**2.159 dòng**).
+- **Quyết định kỹ thuật & Bước tiếp theo:**
+  - *Quyết định kỹ thuật:* Quá trình tối ưu bộ nhớ thao tác trên bản sao `df_memory` để không làm biến đổi dữ liệu gốc; lưu ý phép so sánh `df.equals(df_memory)` trả về `False` do sự khác biệt về kiểu dữ liệu (`category`/`int8`/`int32` so với `str`/`int64`) chứ không phải sai lệch giá trị quan sát.
+  - *Bước tiếp theo:*
+    1. Rà soát lại một số chi tiết nhỏ trong [2521001086_Nhom24_TieuLuan.docx](file:///d:/NY%20%C4%90%E1%BA%A0I%20H%E1%BB%8CC/Ti%E1%BB%83u%20lu%E1%BA%ADn/Nhom24_TieuLuan/2521001086_Nhom24_TieuLuan.docx): kiểm tra đánh số mục `3.6.1` → `3.6.3` (thiếu `3.6.2`) và cụm từ "mô hình AI / học máy" ở tiêu đề Bảng 4.1, Mục 4.3.2 cho đồng bộ với cấu trúc 4 chương mới.
+    2. Cập nhật lại toàn bộ mục lục, danh mục bảng biểu/hình vẽ (`Ctrl + A` rồi `F9`) và xuất bản tệp PDF nộp bài cuối cùng.
+
+---
+
 ## [2026-11-26 23:48] - Tổng Hợp Tệp Toàn Bộ Mã Nguồn Tiểu Luận Chuẩn Mẫu Nộp Bài (Toàn bộ mã nguồn.md)
 - **Thời gian thực hiện:** 23:45 – 23:49 (26/11/2026)
 - **Môi trường:** Windows, Antigravity IDE, PowerShell, Git

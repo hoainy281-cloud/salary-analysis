@@ -2,29 +2,28 @@
 
 **Đề tài:** Dự báo Mức lương và Định chuẩn Thu nhập Toàn cầu (Global Tech & Business Salary Big Dataset) (PRJ-24)  
 **Nhóm 24:** Hồ Thị Hoài Ny (2521001086), Đỗ Ngọc Liến (2521001071) · **Giảng viên:** ThS. Trần Mạnh Tường · **Lớp học phần:** 2631101190501  
-**Ngày tổng hợp:** 26/11/2026 23:47 · **Số tệp:** 14 · **Tổng số dòng:** 3.104  
-**Tệp đi kèm:** `Nhật ký làm việc/Nhật ký tiểu luận.md` (nhật ký làm việc) và `Nhom24_TieuLuan.docx` (báo cáo tiểu luận chính thức).
+**Ngày tổng hợp:** 28/11/2026 21:18 · **Số tệp:** 5 · **Tổng số dòng:** 2.159  
+**Tệp đi kèm:** `Nhật ký làm việc/Nhật ký tiểu luận.md` (nhật ký làm việc) và `Nhom24_TieuLuan/2521001086_Nhom24_TieuLuan.docx` (báo cáo tiểu luận chính thức).
 
 ---
 
 ## Cách đọc tệp này
 
-- Tệp gom **nguyên văn** toàn bộ mã nguồn phục vụ trực tiếp cho bài tiểu luận, lấy từ thư mục `Tiểu luận/` trong workspace. Tệp gốc trong workspace là bản chạy được; tệp này dùng để đọc, đối chiếu và chấm bài.
+- Tệp gom **nguyên văn** toàn bộ mã nguồn phục vụ trực tiếp cho bài tiểu luận, lấy từ thư mục `Tiểu luận/Sản phẩm thực hiện/` trong workspace. Tệp gốc trong workspace là bản chạy được; tệp này dùng để đọc, đối chiếu và chấm bài.
 - **Số ở đầu mỗi dòng code là số dòng trong tệp gốc** (cột `số | mã`), dùng để đối chiếu khi bài hoặc khi vấn đáp nhắc "dòng N của tệp X". Riêng với 4 tệp sổ tay Jupyter (`.ipynb`), toàn bộ mã Python trong các ô `code` được trích nguyên văn theo đúng thứ tự chạy (ngăn cách bằng nhãn `# %% [Cell X]`) và đánh số dòng liên tục để tránh phình dung lượng bởi chuỗi ảnh base64 đầu ra; muốn chạy trực tiếp thì mở tệp gốc.
 - Mỗi tệp có một khung ghi chú: vai trò, mục tương ứng trong bài, đầu vào → đầu ra, các hàm/lớp chính kèm số dòng, ghi chú chạy. SHA-256 (12 ký tự đầu) tính trên tệp gốc trong workspace giúp đối chiếu tính nguyên vẹn.
 - Không gồm: tệp tự sinh (`__pycache__`), dữ liệu thô/sạch (`.csv`), biểu đồ (`.png`) và các tệp văn bản báo cáo (`.docx`, `.md`).
 
 ## Môi trường và thứ tự chạy
 
-Môi trường Python 3 với `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `plotly`, `streamlit` và gói `sklearn` nội bộ (8 tệp ở Phần 2). Thứ tự thực thi theo từng giai đoạn:
+Môi trường Python 3 với `pandas`, `numpy`, `matplotlib`, `seaborn`, `scipy`, `plotly`, `streamlit`. Thứ tự thực thi theo từng giai đoạn:
 
 ```
- 1  Chương 3_.../bao_cao_du_lieu_pythonkhdl.ipynb   # 3.1–3.3.1 kiểm toán chất lượng dữ liệu gốc
- 2  Chương 3_.../xulydulieu.ipynb                    # 3.3.2–3.3.4 làm sạch 7 bước -> data_pythonkhdl_cleaned_phase.csv
- 3  Chương 3_.../trucquanhoa.ipynb                   # 3.4–3.6 EDA, ma trận 9x7, ANOVA/Kruskal-Wallis, Hình 3.2–3.9
- 4  Chương 3_.../dashboard.py                        # 3.3–3.6, 5.1 Dashboard tương tác Streamlit / Plotly
- 5  Chương 4_.../execute_experiments.py              # 4.1–4.5 chạy thực nghiệm ML, xuất CSV & Hình 4.1–4.4
- 6  Chương 4_.../mo_hinh_ml_chuong4.ipynb            # 4.1–4.6 sổ tay thực nghiệm và diễn giải Chương 4
+ 1  Sản phẩm thực hiện/bao_cao_du_lieu_pythonkhdl.ipynb   # 3.1–3.3.1 kiểm toán chất lượng dữ liệu gốc
+ 2  Sản phẩm thực hiện/xulydulieu.ipynb                    # 3.3.2–3.3.4 làm sạch 7 bước -> data_pythonkhdl_cleaned_phase.csv
+ 3  Sản phẩm thực hiện/3_2_3_toi_uu_bo_nho.ipynb           # 3.2.3 tối ưu kiểu dữ liệu và đo dung lượng bộ nhớ
+ 4  Sản phẩm thực hiện/trucquanhoa.ipynb                   # 3.4–3.6 EDA, ma trận 9x7, ANOVA/Kruskal-Wallis, Hình 3.2–3.9
+ 5  Sản phẩm thực hiện/dashboard.py                        # 3.3–3.6, 4.1 Dashboard tương tác Streamlit / Plotly
 ```
 
 ## Bảng tổng quan
@@ -33,26 +32,17 @@ STT trùng với số thứ tự tiêu đề của từng tệp bên dưới (v�
 
 | STT | Tệp | Mục trong bài | Số dòng |
 | ----: | :---- | :---- | ----: |
-| 1 | `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/bao_cao_du_lieu_pythonkhdl.ipynb` | 3.1–3.3.1 (Bảng 3.1, 3.2) | 74 |
-| 2 | `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/xulydulieu.ipynb` | 3.3.2–3.3.4 (Bảng 3.3, Hình 3.1) | 272 |
-| 3 | `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/trucquanhoa.ipynb` | 3.4–3.6 (Bảng 3.4–3.12, Hình 3.2–3.9) | 552 |
-| 4 | `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/dashboard.py` | 3.3–3.6, 5.1 | 1.180 |
-| 5 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/__init__.py` | 2.5, 4.2–4.4 | 1 |
-| 6 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/preprocessing.py` | 2.5, 4.2 | 138 |
-| 7 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/compose.py` | 2.5, 4.2 | 50 |
-| 8 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/pipeline.py` | 2.5, 4.2–4.3 | 35 |
-| 9 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/model_selection.py` | 4.2 | 31 |
-| 10 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/linear_model.py` | 2.5, 4.3 | 61 |
-| 11 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/ensemble.py` | 2.5, 4.3, 4.5 | 107 |
-| 12 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/metrics.py` | 4.4 | 30 |
-| 13 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/execute_experiments.py` | 4.1–4.5 (Bảng 4.1–4.3, Hình 4.1–4.4) | 307 |
-| 14 | `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/mo_hinh_ml_chuong4.ipynb` | 4.1–4.6 (Bảng 4.1–4.3, Hình 4.1–4.4) | 266 |
+| 1 | `Sản phẩm thực hiện/bao_cao_du_lieu_pythonkhdl.ipynb` | 3.1–3.3.1 (Bảng 3.1, 3.2) | 74 |
+| 2 | `Sản phẩm thực hiện/xulydulieu.ipynb` | 3.3.2–3.3.4 (Bảng 3.3, Hình 3.1) | 272 |
+| 3 | `Sản phẩm thực hiện/trucquanhoa.ipynb` | 3.4–3.6 (Bảng 3.4–3.12, Hình 3.2–3.9) | 552 |
+| 4 | `Sản phẩm thực hiện/dashboard.py` | 3.3–3.6, 4.1 | 1.180 |
+| 5 | `Sản phẩm thực hiện/3_2_3_toi_uu_bo_nho.ipynb` | 3.2.3 (Tối ưu bộ nhớ dữ liệu) | 81 |
 
 ---
 
-## Phần 1\. Kiểm toán, làm sạch, khám phá dữ liệu và Dashboard (Chương 3)
+## Phần 1\. Kiểm toán, làm sạch, tối ưu bộ nhớ, khám phá dữ liệu và Dashboard (Chương 3)
 
-### 1\. `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/bao_cao_du_lieu_pythonkhdl.ipynb`
+### 1\. `Sản phẩm thực hiện/bao_cao_du_lieu_pythonkhdl.ipynb`
 
 > **Vai trò:** Kiểm toán chất lượng dữ liệu gốc (DF_RAW): đọc nhận diện chuỗi thiếu ẩn, kiểm tra trùng lặp, phát hiện tạp chất đơn vị, cắt cụt chuỗi và vi phạm miền giá trị.  
 > **Mục trong bài:** 3.1–3.3.1 (Bảng 3.1, 3.2)  
@@ -138,14 +128,14 @@ STT trùng với số thứ tự tiêu đề của từng tệp bên dưới (v�
 74 | print("=" * 65)
 ```
 
-### 2\. `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/xulydulieu.ipynb`
+### 2\. `Sản phẩm thực hiện/xulydulieu.ipynb`
 
 > **Vai trò:** Pipeline 7 bước tiền xử lý và làm sạch dữ liệu: khử trùng lặp, bóc tách đơn vị đo/tiền tệ, chuẩn hóa chuỗi cắt cụt, thanh lọc mã lỗi (-1, 9999), điền khuyết Mode/Median và ép kiểu chuẩn.  
 > **Mục trong bài:** 3.3.2–3.3.4 (Bảng 3.3, Hình 3.1)  
 > **Đầu vào → đầu ra:** `Dữ liệu/data pythonkhdl.csv` → `data_pythonkhdl_cleaned_phase.csv`, `ty_le_khuyet_thieu.png`  
 > **Hàm/lớp chính (dòng):** `lam_sach_cot_so` (37)  
 > **Ghi chú:** Bảo toàn 100% quy mô mẫu 100.000 dòng × 20 cột, đưa tỷ lệ ô khuyết về 0,00%.  
-> *272 dòng · SHA-256 `d65c2f044e1c…`*
+> *272 dòng · SHA-256 `352ecf0b1491…`*
 
 ```py
   1 | # %% [Cell 2]
@@ -422,7 +412,7 @@ STT trùng với số thứ tự tiêu đề của từng tệp bên dưới (v�
 272 | print("=" * 60)
 ```
 
-### 3\. `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/trucquanhoa.ipynb`
+### 3\. `Sản phẩm thực hiện/trucquanhoa.ipynb`
 
 > **Vai trò:** Phân tích khám phá (EDA) đơn biến, đa biến, kiểm chứng phép biến đổi logarit, ma trận định chuẩn thu nhập 9×7, kiểm định ANOVA/Kruskal-Wallis/Levene và xuất Dashboard 300 DPI.  
 > **Mục trong bài:** 3.4–3.6 (Bảng 3.4–3.12, Hình 3.2–3.9)  
@@ -986,7 +976,7 @@ STT trùng với số thứ tự tiêu đề của từng tệp bên dưới (v�
 552 |     print('Môi trường chưa cài đặt Plotly, biểu đồ tĩnh Seaborn 300 DPI đã sẵn sàng thay thế.')
 ```
 
-### 4\. `Chương 3_THU THẬP, GHÉP NỐI VÀ PHÂN TÍCH KHÁM PHÁ DỮ LIỆU (EDA)/dashboard.py`
+### 4\. `Sản phẩm thực hiện/dashboard.py`
 
 > **Vai trò:** Ứng dụng Web Dashboard tương tác 4 nhóm (Raw Data, Cleaned Data, EDA & Benchmarking 9×7, C&B Insights) bằng Streamlit + Plotly, hỗ trợ tự khởi chạy hoặc mở Plotly độc lập.  
 > **Mục trong bài:** 3.3–3.6, 5.1  
@@ -2178,1154 +2168,96 @@ STT trùng với số thứ tự tiêu đề của từng tệp bên dưới (v�
 1180 | """, unsafe_allow_html=True)
 ```
 
-## Phần 2\. Gói Scikit-learn nội bộ tương thích API (Mục 2.5, Chương 4)
+### 5\. `Sản phẩm thực hiện/3_2_3_toi_uu_bo_nho.ipynb`
 
-### 5\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/__init__.py`
-
-> **Vai trò:** Khai báo phiên bản gói `sklearn` nội bộ tương thích chuẩn API Scikit-learn.  
-> **Mục trong bài:** 2.5, 4.2–4.4  
-> **Đầu vào → đầu ra:** —  
-> **Hàm/lớp chính (dòng):** —  
-> **Ghi chú:** Nạp tự động khi `import sklearn` trong thư mục Chương 4.  
-> *1 dòng · SHA-256 `f148686045c7…`*
+> **Vai trò:** Tối ưu bộ nhớ dữ liệu sau làm sạch: chuyển 4 thuộc tính phân loại sang `category`, thu gọn các cột `int64` bằng `downcast='integer'`, đo lường mức giảm dung lượng trước/sau tối ưu và kiểm tra kích thước dữ liệu.  
+> **Mục trong bài:** 3.2.3 (Tối ưu bộ nhớ dữ liệu)  
+> **Đầu vào → đầu ra:** `Dữ liệu/data_pythonkhdl_cleaned_phase.csv` → `df_memory` (giảm từ 18,41 MB xuống 7,15 MB, tiết kiệm 61,15%)  
+> **Hàm/lớp chính (dòng):** Trích xuất 5 ô mã nguồn (Cell 3, 5, 7, 9, 11)  
+> **Ghi chú:** Chạy tuần tự trong Jupyter Notebook; mã nguồn trích từ các ô `code`.  
+> *81 dòng · SHA-256 `3edb5d9049f1…`*
 
 ```py
- 1 | __version__ = "1.4.0"
-```
-
-### 6\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/preprocessing.py`
-
-> **Vai trò:** Các bộ biến đổi tiền xử lý: chuẩn hóa Z-score (`StandardScaler`), mã hóa nhị phân (`OneHotEncoder`) và mã hóa thứ bậc (`OrdinalEncoder`).  
-> **Mục trong bài:** 2.5, 4.2  
-> **Đầu vào → đầu ra:** DataFrame/ndarray đầu vào → ma trận đặc trưng số hóa  
-> **Hàm/lớp chính (dòng):** `StandardScaler` (4), `OneHotEncoder` (42), `OrdinalEncoder` (95)  
-> **Ghi chú:** Dùng `.to_numpy(..., copy=True)` tránh lỗi read-only array trên Pandas 3.0.  
-> *138 dòng · SHA-256 `fc0bf439cee7…`*
-
-```py
-  1 | import numpy as np
-  2 | import pandas as pd
-  3 | 
-  4 | class StandardScaler:
-  5 |     def __init__(self, with_mean=True, with_std=True):
-  6 |         self.with_mean = with_mean
-  7 |         self.with_std = with_std
-  8 |         self.mean_ = None
-  9 |         self.scale_ = None
- 10 |         self.feature_names_in_ = None
- 11 | 
- 12 |     def fit(self, X, y=None):
- 13 |         if isinstance(X, pd.DataFrame):
- 14 |             self.feature_names_in_ = np.array(X.columns)
- 15 |             X_mat = X.to_numpy(dtype=np.float64, copy=True)
- 16 |         else:
- 17 |             X_mat = np.asarray(X, dtype=np.float64)
- 18 |         
- 19 |         self.mean_ = np.mean(X_mat, axis=0) if self.with_mean else np.zeros(X_mat.shape[1])
- 20 |         var = np.var(X_mat, axis=0)
- 21 |         self.scale_ = np.sqrt(var).copy() if self.with_std else np.ones(X_mat.shape[1])
- 22 |         self.scale_[self.scale_ == 0] = 1.0
- 23 |         return self
- 24 | 
- 25 |     def transform(self, X):
- 26 |         if isinstance(X, pd.DataFrame):
- 27 |             X_mat = X.to_numpy(dtype=np.float64, copy=True)
- 28 |         else:
- 29 |             X_mat = np.asarray(X, dtype=np.float64)
- 30 |         return (X_mat - self.mean_) / self.scale_
- 31 | 
- 32 |     def fit_transform(self, X, y=None):
- 33 |         return self.fit(X, y).transform(X)
- 34 | 
- 35 |     def get_feature_names_out(self, input_features=None):
- 36 |         if input_features is not None:
- 37 |             return np.asarray(input_features, dtype=object)
- 38 |         if self.feature_names_in_ is not None:
- 39 |             return self.feature_names_in_
- 40 |         return np.array([f"x{i}" for i in range(len(self.mean_))], dtype=object)
- 41 | 
- 42 | class OneHotEncoder:
- 43 |     def __init__(self, handle_unknown='ignore', drop=None, sparse_output=False):
- 44 |         self.handle_unknown = handle_unknown
- 45 |         self.drop = drop
- 46 |         self.sparse_output = sparse_output
- 47 |         self.categories_ = []
- 48 |         self.feature_names_in_ = None
- 49 | 
- 50 |     def fit(self, X, y=None):
- 51 |         if isinstance(X, pd.DataFrame):
- 52 |             self.feature_names_in_ = np.array(X.columns)
- 53 |             cols = [X[col].to_numpy() for col in X.columns]
- 54 |         else:
- 55 |             X_mat = np.asarray(X)
- 56 |             cols = [X_mat[:, j] for j in range(X_mat.shape[1])]
- 57 |             self.feature_names_in_ = np.array([f"x{j}" for j in range(len(cols))])
- 58 | 
- 59 |         self.categories_ = []
- 60 |         for col in cols:
- 61 |             cats = np.unique(col[~pd.isna(col)])
- 62 |             try:
- 63 |                 cats = np.sort(cats)
- 64 |             except Exception:
- 65 |                 cats = np.array(sorted(list(cats), key=str))
- 66 |             self.categories_.append(cats)
- 67 |         return self
- 68 | 
- 69 |     def transform(self, X):
- 70 |         if isinstance(X, pd.DataFrame):
- 71 |             cols = [X[col].to_numpy() for col in X.columns]
- 72 |         else:
- 73 |             X_mat = np.asarray(X)
- 74 |             cols = [X_mat[:, j] for j in range(X_mat.shape[1])]
- 75 | 
- 76 |         encoded_cols = []
- 77 |         for j, (col, cats) in enumerate(zip(cols, self.categories_)):
- 78 |             for cat in cats:
- 79 |                 encoded_cols.append((col == cat).astype(np.float64))
- 80 |         if len(encoded_cols) == 0:
- 81 |             return np.empty((len(cols[0]), 0), dtype=np.float64)
- 82 |         return np.column_stack(encoded_cols)
- 83 | 
- 84 |     def fit_transform(self, X, y=None):
- 85 |         return self.fit(X, y).transform(X)
- 86 | 
- 87 |     def get_feature_names_out(self, input_features=None):
- 88 |         names = input_features if input_features is not None else self.feature_names_in_
- 89 |         out = []
- 90 |         for name, cats in zip(names, self.categories_):
- 91 |             for cat in cats:
- 92 |                 out.append(f"{name}_{cat}")
- 93 |         return np.asarray(out, dtype=object)
- 94 | 
- 95 | class OrdinalEncoder:
- 96 |     def __init__(self, categories='auto', handle_unknown='use_encoded_value', unknown_value=np.nan):
- 97 |         self.categories = categories
- 98 |         self.handle_unknown = handle_unknown
- 99 |         self.unknown_value = unknown_value
-100 |         self.categories_ = []
-101 |         self.feature_names_in_ = None
-102 | 
-103 |     def fit(self, X, y=None):
-104 |         if isinstance(X, pd.DataFrame):
-105 |             self.feature_names_in_ = np.array(X.columns)
-106 |             cols = [X[col].to_numpy() for col in X.columns]
-107 |         else:
-108 |             X_mat = np.asarray(X)
-109 |             cols = [X_mat[:, j] for j in range(X_mat.shape[1])]
-110 |             self.feature_names_in_ = np.array([f"x{j}" for j in range(len(cols))])
-111 | 
-112 |         if self.categories == 'auto':
-113 |             self.categories_ = [np.sort(np.unique(c)) for c in cols]
-114 |         else:
-115 |             self.categories_ = [np.asarray(c) for c in self.categories]
-116 |         return self
-117 | 
-118 |     def transform(self, X):
-119 |         if isinstance(X, pd.DataFrame):
-120 |             cols = [X[col].to_numpy() for col in X.columns]
-121 |         else:
-122 |             X_mat = np.asarray(X)
-123 |             cols = [X_mat[:, j] for j in range(X_mat.shape[1])]
-124 | 
-125 |         res = []
-126 |         for col, cats in zip(cols, self.categories_):
-127 |             mapping = {cat: idx for idx, cat in enumerate(cats)}
-128 |             out_col = np.array([mapping.get(val, self.unknown_value) for val in col], dtype=np.float64)
-129 |             res.append(out_col)
-130 |         return np.column_stack(res)
-131 | 
-132 |     def fit_transform(self, X, y=None):
-133 |         return self.fit(X, y).transform(X)
-134 | 
-135 |     def get_feature_names_out(self, input_features=None):
-136 |         if input_features is not None:
-137 |             return np.asarray(input_features, dtype=object)
-138 |         return self.feature_names_in_
-```
-
-### 7\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/compose.py`
-
-> **Vai trò:** Đóng gói xử lý song song các nhóm biến số, thứ bậc và danh nghĩa chống rò rỉ dữ liệu.  
-> **Mục trong bài:** 2.5, 4.2  
-> **Đầu vào → đầu ra:** Danh sách `transformers` + DataFrame → ma trận đặc trưng hợp nhất  
-> **Hàm/lớp chính (dòng):** `ColumnTransformer` (4)  
-> **Ghi chú:** Chỉ học tham số (`fit`) trên tập huấn luyện.  
-> *50 dòng · SHA-256 `7c58ca6e9667…`*
-
-```py
- 1 | import numpy as np
+ 1 | # %% [Cell 3]
  2 | import pandas as pd
- 3 | 
- 4 | class ColumnTransformer:
- 5 |     def __init__(self, transformers, remainder='drop'):
- 6 |         self.transformers = transformers
- 7 |         self.remainder = remainder
- 8 |         self.transformers_ = []
+ 3 | from tkinter import Tk, filedialog
+ 4 | 
+ 5 | # Mở cửa sổ để chọn file CSV
+ 6 | root = Tk()
+ 7 | root.withdraw()
+ 8 | root.attributes("-topmost", True)
  9 | 
-10 |     def fit(self, X, y=None):
-11 |         self.transformers_ = []
-12 |         for name, trans, cols in self.transformers:
-13 |             if trans == 'drop':
-14 |                 continue
-15 |             if isinstance(X, pd.DataFrame):
-16 |                 X_subset = X[cols]
-17 |             else:
-18 |                 X_subset = X[:, cols]
-19 |             trans.fit(X_subset, y)
-20 |             self.transformers_.append((name, trans, cols))
-21 |         return self
-22 | 
-23 |     def transform(self, X):
-24 |         outputs = []
-25 |         for name, trans, cols in self.transformers_:
-26 |             if isinstance(X, pd.DataFrame):
-27 |                 X_subset = X[cols]
-28 |             else:
-29 |                 X_subset = X[:, cols]
-30 |             out = trans.transform(X_subset)
-31 |             if out.ndim == 1:
-32 |                 out = out.reshape(-1, 1)
-33 |             outputs.append(out)
-34 |         if len(outputs) == 0:
-35 |             return np.empty((len(X), 0), dtype=np.float64)
-36 |         return np.hstack(outputs)
-37 | 
-38 |     def fit_transform(self, X, y=None):
-39 |         return self.fit(X, y).transform(X)
-40 | 
-41 |     def get_feature_names_out(self, input_features=None):
-42 |         feature_names = []
-43 |         for name, trans, cols in self.transformers_:
-44 |             if hasattr(trans, 'get_feature_names_out'):
-45 |                 names = trans.get_feature_names_out(cols)
-46 |             else:
-47 |                 names = cols
-48 |             for n in names:
-49 |                 feature_names.append(f"{name}__{n}")
-50 |         return np.asarray(feature_names, dtype=object)
-```
-
-### 8\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/pipeline.py`
-
-> **Vai trò:** Chuỗi hóa các bước tiền xử lý và mô hình hồi quy thành một đối tượng thống nhất (`fit`, `predict`, `fit_transform`).  
-> **Mục trong bài:** 2.5, 4.2–4.3  
-> **Đầu vào → đầu ra:** Các bước `(name, estimator)` → Pipeline hoàn chỉnh  
-> **Hàm/lớp chính (dòng):** `Pipeline` (3)  
-> **Ghi chú:** Đảm bảo tập Test đi qua đúng tham số biến đổi đã học từ tập Train.  
-> *35 dòng · SHA-256 `e2bef64a716c…`*
-
-```py
- 1 | import numpy as np
- 2 | 
- 3 | class Pipeline:
- 4 |     def __init__(self, steps):
- 5 |         self.steps = steps
- 6 |         self.named_steps = dict(steps)
- 7 | 
- 8 |     def fit(self, X, y=None, **fit_params):
- 9 |         Xt = X
-10 |         for name, step in self.steps[:-1]:
-11 |             if step is not None:
-12 |                 Xt = step.fit_transform(Xt, y)
-13 |         final_step = self.steps[-1][1]
-14 |         final_step.fit(Xt, y, **fit_params)
-15 |         return self
+10 | duong_dan = filedialog.askopenfilename(
+11 |     title="Chọn file dữ liệu đã làm sạch",
+12 |     filetypes=[("CSV files", "*.csv")]
+13 | )
+14 | 
+15 | root.destroy()
 16 | 
-17 |     def predict(self, X):
-18 |         Xt = X
-19 |         for name, step in self.steps[:-1]:
-20 |             if step is not None:
-21 |                 Xt = step.transform(Xt)
-22 |         final_step = self.steps[-1][1]
-23 |         return final_step.predict(Xt)
-24 | 
-25 |     def fit_transform(self, X, y=None, **fit_params):
-26 |         Xt = X
-27 |         for name, step in self.steps[:-1]:
-28 |             if step is not None:
-29 |                 Xt = step.fit_transform(Xt, y)
-30 |         final_step = self.steps[-1][1]
-31 |         if hasattr(final_step, 'fit_transform'):
-32 |             return final_step.fit_transform(Xt, y, **fit_params)
-33 |         else:
-34 |             final_step.fit(Xt, y, **fit_params)
-35 |             return final_step.predict(Xt)
-```
-
-### 9\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/model_selection.py`
-
-> **Vai trò:** Phân chia tập huấn luyện và kiểm tra ngẫu nhiên có kiểm soát hạt giống (`random_state`).  
-> **Mục trong bài:** 4.2  
-> **Đầu vào → đầu ra:** `X`, `y` → `X_train, X_test, y_train, y_test`  
-> **Hàm/lớp chính (dòng):** `train_test_split` (4)  
-> **Ghi chú:** Dùng tỷ lệ 80/20 với `random_state=42`.  
-> *31 dòng · SHA-256 `e7c30c0c8095…`*
-
-```py
- 1 | import numpy as np
- 2 | import pandas as pd
- 3 | 
- 4 | def train_test_split(*arrays, test_size=0.25, random_state=None, shuffle=True):
- 5 |     if len(arrays) == 0:
- 6 |         raise ValueError("At least one array required")
- 7 |     n = len(arrays[0])
- 8 |     if isinstance(test_size, float):
- 9 |         n_test = int(np.round(n * test_size))
-10 |     else:
-11 |         n_test = int(test_size)
-12 | 
-13 |     if shuffle:
-14 |         rng = np.random.RandomState(random_state)
-15 |         indices = rng.permutation(n)
-16 |     else:
-17 |         indices = np.arange(n)
-18 | 
-19 |     test_idx = indices[:n_test]
-20 |     train_idx = indices[n_test:]
-21 | 
-22 |     res = []
-23 |     for arr in arrays:
-24 |         if isinstance(arr, (pd.DataFrame, pd.Series)):
-25 |             res.append(arr.iloc[train_idx].reset_index(drop=True))
-26 |             res.append(arr.iloc[test_idx].reset_index(drop=True))
-27 |         else:
-28 |             arr_np = np.asarray(arr)
-29 |             res.append(arr_np[train_idx])
-30 |             res.append(arr_np[test_idx])
-31 |     return res
-```
-
-### 10\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/linear_model.py`
-
-> **Vai trò:** Cài đặt hồi quy tuyến tính OLS (`LinearRegression`) bằng bình phương tối thiểu và hồi quy Ridge phạt L2 (`Ridge`).  
-> **Mục trong bài:** 2.5, 4.3  
-> **Đầu vào → đầu ra:** Ma trận đặc trưng `X`, vector mục tiêu `y` → hệ số hồi quy và giá trị dự báo  
-> **Hàm/lớp chính (dòng):** `LinearRegression` (3), `Ridge` (29)  
-> **Ghi chú:** Không phạt hệ số chặn (`I[0, 0] = 0.0`) trong `Ridge`.  
-> *61 dòng · SHA-256 `2cae5358d311…`*
-
-```py
- 1 | import numpy as np
- 2 | 
- 3 | class LinearRegression:
- 4 |     def __init__(self, fit_intercept=True):
- 5 |         self.fit_intercept = fit_intercept
- 6 |         self.coef_ = None
- 7 |         self.intercept_ = 0.0
- 8 | 
- 9 |     def fit(self, X, y):
-10 |         X_mat = np.asarray(X, dtype=np.float64)
-11 |         y_vec = np.asarray(y, dtype=np.float64)
-12 |         n, p = X_mat.shape
-13 | 
-14 |         if self.fit_intercept:
-15 |             X_design = np.column_stack([np.ones(n, dtype=np.float64), X_mat])
-16 |             beta, _, _, _ = np.linalg.lstsq(X_design, y_vec, rcond=None)
-17 |             self.intercept_ = float(beta[0])
-18 |             self.coef_ = np.asarray(beta[1:], dtype=np.float64)
-19 |         else:
-20 |             beta, _, _, _ = np.linalg.lstsq(X_mat, y_vec, rcond=None)
-21 |             self.intercept_ = 0.0
-22 |             self.coef_ = np.asarray(beta, dtype=np.float64)
-23 |         return self
-24 | 
-25 |     def predict(self, X):
-26 |         X_mat = np.asarray(X, dtype=np.float64)
-27 |         return X_mat @ self.coef_ + self.intercept_
-28 | 
-29 | class Ridge:
-30 |     def __init__(self, alpha=1.0, fit_intercept=True):
-31 |         self.alpha = float(alpha)
-32 |         self.fit_intercept = fit_intercept
-33 |         self.coef_ = None
-34 |         self.intercept_ = 0.0
+17 | if not duong_dan:
+18 |     raise ValueError("Bạn chưa chọn file dữ liệu!")
+19 | 
+20 | # Đọc dữ liệu
+21 | df = pd.read_csv(duong_dan)
+22 | 
+23 | print("Đã đọc dữ liệu thành công!")
+24 | print("Tên file:", duong_dan)
+25 | print("Kích thước dữ liệu:", df.shape)
+26 | 
+27 | df.info()
+28 | # %% [Cell 5]
+29 | memory_before = df.memory_usage(deep=True).sum() / (1024 ** 2)
+30 | 
+31 | print(f"Dung lượng bộ nhớ trước tối ưu: {memory_before:.2f} MB")
+32 | # %% [Cell 7]
+33 | # Tạo bản sao để giữ nguyên DataFrame ban đầu
+34 | df_memory = df.copy()
 35 | 
-36 |     def fit(self, X, y):
-37 |         X_mat = np.asarray(X, dtype=np.float64)
-38 |         y_vec = np.asarray(y, dtype=np.float64)
-39 |         n, p = X_mat.shape
-40 | 
-41 |         if self.fit_intercept:
-42 |             X_design = np.column_stack([np.ones(n, dtype=np.float64), X_mat])
-43 |             I = np.eye(p + 1, dtype=np.float64)
-44 |             I[0, 0] = 0.0
-45 |             XtX = X_design.T @ X_design
-46 |             Xty = X_design.T @ y_vec
-47 |             beta = np.linalg.solve(XtX + self.alpha * I, Xty)
-48 |             self.intercept_ = float(beta[0])
-49 |             self.coef_ = np.asarray(beta[1:], dtype=np.float64)
-50 |         else:
-51 |             I = np.eye(p, dtype=np.float64)
-52 |             XtX = X_mat.T @ X_mat
-53 |             Xty = X_mat.T @ y_vec
-54 |             beta = np.linalg.solve(XtX + self.alpha * I, Xty)
-55 |             self.intercept_ = 0.0
-56 |             self.coef_ = np.asarray(beta, dtype=np.float64)
-57 |         return self
-58 | 
-59 |     def predict(self, X):
-60 |         X_mat = np.asarray(X, dtype=np.float64)
-61 |         return X_mat @ self.coef_ + self.intercept_
-```
-
-### 11\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/ensemble.py`
-
-> **Vai trò:** Cài đặt rừng ngẫu nhiên hồi quy (`RandomForestRegressor`) với lấy mẫu bootstrap 75%, tách nhánh theo mức giảm SSE và tính `feature_importances_` (MDI).  
-> **Mục trong bài:** 2.5, 4.3, 4.5  
-> **Đầu vào → đầu ra:** Ma trận đặc trưng `X`, vector `y` → tập cây quyết định và độ quan trọng đặc trưng  
-> **Hàm/lớp chính (dòng):** `RandomForestRegressor` (3)  
-> **Ghi chú:** Cấu hình thực nghiệm: `n_estimators=30`, `max_depth=12`, `min_samples_split=20`, `max_features='sqrt'`.  
-> *107 dòng · SHA-256 `7f5644e1c7a8…`*
-
-```py
-  1 | import numpy as np
-  2 | 
-  3 | class RandomForestRegressor:
-  4 |     def __init__(self, n_estimators=30, max_depth=12, min_samples_split=20, max_features='sqrt', random_state=42, n_jobs=-1):
-  5 |         self.n_estimators = int(n_estimators)
-  6 |         self.max_depth = int(max_depth)
-  7 |         self.min_samples_split = int(min_samples_split)
-  8 |         self.max_features = max_features
-  9 |         self.random_state = random_state
- 10 |         self.n_jobs = n_jobs
- 11 |         self.trees = []
- 12 |         self.feature_importances_ = None
- 13 | 
- 14 |     def fit(self, X, y):
- 15 |         X_mat = np.asarray(X, dtype=np.float64)
- 16 |         y_vec = np.asarray(y, dtype=np.float64)
- 17 |         n_samples, n_features = X_mat.shape
- 18 |         rng = np.random.RandomState(self.random_state)
- 19 | 
- 20 |         if self.max_features == 'sqrt':
- 21 |             m_try = max(1, int(np.sqrt(n_features)))
- 22 |         elif isinstance(self.max_features, int):
- 23 |             m_try = min(n_features, max(1, self.max_features))
- 24 |         else:
- 25 |             m_try = n_features
- 26 | 
- 27 |         self.trees = []
- 28 |         self.feature_importances_ = np.zeros(n_features, dtype=np.float64)
- 29 | 
- 30 |         for _ in range(self.n_estimators):
- 31 |             boot_idx = rng.choice(n_samples, size=int(n_samples * 0.75), replace=True)
- 32 |             X_b = X_mat[boot_idx]
- 33 |             y_b = y_vec[boot_idx]
- 34 |             tree, importances = self._build_tree(X_b, y_b, depth=0, rng=rng, m_try=m_try)
- 35 |             self.trees.append(tree)
- 36 |             self.feature_importances_ += importances
- 37 | 
- 38 |         tot = np.sum(self.feature_importances_)
- 39 |         if tot > 0:
- 40 |             self.feature_importances_ /= tot
- 41 |         return self
- 42 | 
- 43 |     def _build_tree(self, X, y, depth, rng, m_try):
- 44 |         n_samples, n_features = X.shape
- 45 |         mean_val = float(np.mean(y))
- 46 |         var_val = float(np.var(y))
- 47 |         importances = np.zeros(n_features, dtype=np.float64)
- 48 | 
- 49 |         if depth >= self.max_depth or n_samples < self.min_samples_split or var_val < 1e-4:
- 50 |             return {'leaf': True, 'val': mean_val}, importances
- 51 | 
- 52 |         feat_sub = rng.choice(n_features, size=m_try, replace=False)
- 53 |         best_red = 0.0
- 54 |         best_feat = -1
- 55 |         best_th = 0.0
- 56 |         total_sse = var_val * n_samples
- 57 | 
- 58 |         for feat in feat_sub:
- 59 |             col = X[:, feat]
- 60 |             uniques = np.unique(col)
- 61 |             if len(uniques) <= 1:
- 62 |                 continue
- 63 |             if len(uniques) > 12:
- 64 |                 thresholds = np.percentile(uniques, np.linspace(10, 90, 8))
- 65 |             else:
- 66 |                 thresholds = (uniques[:-1] + uniques[1:]) / 2.0
- 67 | 
- 68 |             for th in thresholds:
- 69 |                 left_mask = col <= th
- 70 |                 n_l = np.sum(left_mask)
- 71 |                 n_r = n_samples - n_l
- 72 |                 if n_l < 5 or n_r < 5:
- 73 |                     continue
- 74 |                 y_l = y[left_mask]
- 75 |                 y_r = y[~left_mask]
- 76 |                 sse_l = np.sum((y_l - np.mean(y_l)) ** 2)
- 77 |                 sse_r = np.sum((y_r - np.mean(y_r)) ** 2)
- 78 |                 red = total_sse - (sse_l + sse_r)
- 79 |                 if red > best_red:
- 80 |                     best_red = red
- 81 |                     best_feat = feat
- 82 |                     best_th = th
- 83 | 
- 84 |         if best_red <= 0.0 or best_feat == -1:
- 85 |             return {'leaf': True, 'val': mean_val}, importances
- 86 | 
- 87 |         importances[best_feat] += best_red
- 88 |         left_mask = X[:, best_feat] <= best_th
- 89 |         left_child, left_imp = self._build_tree(X[left_mask], y[left_mask], depth + 1, rng, m_try)
- 90 |         right_child, right_imp = self._build_tree(X[~left_mask], y[~left_mask], depth + 1, rng, m_try)
- 91 |         importances += left_imp + right_imp
- 92 | 
- 93 |         return {'leaf': False, 'feat': best_feat, 'th': best_th, 'left': left_child, 'right': right_child}, importances
- 94 | 
- 95 |     def predict(self, X):
- 96 |         X_mat = np.asarray(X, dtype=np.float64)
- 97 |         preds = np.zeros((len(self.trees), len(X_mat)), dtype=np.float64)
- 98 |         for i, tree in enumerate(self.trees):
- 99 |             preds[i] = [self._predict_one(x, tree) for x in X_mat]
-100 |         return np.mean(preds, axis=0)
-101 | 
-102 |     def _predict_one(self, x, node):
-103 |         if node['leaf']:
-104 |             return node['val']
-105 |         if x[node['feat']] <= node['th']:
-106 |             return self._predict_one(x, node['left'])
-107 |         return self._predict_one(x, node['right'])
-```
-
-### 12\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/sklearn/metrics.py`
-
-> **Vai trò:** Tính bốn chỉ số đánh giá hồi quy: R², MSE, RMSE, MAE và MAPE.  
-> **Mục trong bài:** 4.4  
-> **Đầu vào → đầu ra:** `y_true`, `y_pred` → giá trị độ đo hiệu năng  
-> **Hàm/lớp chính (dòng):** `r2_score` (3), `mean_squared_error` (12), `root_mean_squared_error` (18), `mean_absolute_error` (21), `mean_absolute_percentage_error` (26)  
-> **Ghi chú:** `MAPE` tự động lọc mẫu `y_true != 0`.  
-> *30 dòng · SHA-256 `dcfdd304aedd…`*
-
-```py
- 1 | import numpy as np
- 2 | 
- 3 | def r2_score(y_true, y_pred):
- 4 |     y_true = np.asarray(y_true, dtype=np.float64)
- 5 |     y_pred = np.asarray(y_pred, dtype=np.float64)
- 6 |     ss_res = np.sum((y_true - y_pred) ** 2)
- 7 |     ss_tot = np.sum((y_true - np.mean(y_true)) ** 2)
- 8 |     if ss_tot == 0:
- 9 |         return 0.0
-10 |     return float(1.0 - (ss_res / ss_tot))
-11 | 
-12 | def mean_squared_error(y_true, y_pred, squared=True):
-13 |     y_true = np.asarray(y_true, dtype=np.float64)
-14 |     y_pred = np.asarray(y_pred, dtype=np.float64)
-15 |     mse = float(np.mean((y_true - y_pred) ** 2))
-16 |     return mse if squared else float(np.sqrt(mse))
-17 | 
-18 | def root_mean_squared_error(y_true, y_pred):
-19 |     return mean_squared_error(y_true, y_pred, squared=False)
-20 | 
-21 | def mean_absolute_error(y_true, y_pred):
-22 |     y_true = np.asarray(y_true, dtype=np.float64)
-23 |     y_pred = np.asarray(y_pred, dtype=np.float64)
-24 |     return float(np.mean(np.abs(y_true - y_pred)))
-25 | 
-26 | def mean_absolute_percentage_error(y_true, y_pred):
-27 |     y_true = np.asarray(y_true, dtype=np.float64)
-28 |     y_pred = np.asarray(y_pred, dtype=np.float64)
-29 |     mask = y_true != 0
-30 |     return float(np.mean(np.abs((y_true[mask] - y_pred[mask]) / y_true[mask])))
-```
-
-## Phần 3\. Huấn luyện, đánh giá và giải trình mô hình Machine Learning (Chương 4)
-
-### 13\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/execute_experiments.py`
-
-> **Vai trò:** Kịch bản chạy thực nghiệm ML tự động: chia 80/20, fit 3 mô hình trên 14 đặc trưng, xuất bảng so sánh hiệu năng, bảng độ quan trọng, tệp dự báo Test và 4 biểu đồ 300 DPI.  
-> **Mục trong bài:** 4.1–4.5 (Bảng 4.1–4.3, Hình 4.1–4.4)  
-> **Đầu vào → đầu ra:** `data_pythonkhdl_cleaned_phase.csv` → `ket_qua_so_sanh_mo_hinh.csv`, `feature_importance.csv`, `du_bao_test.csv`, `bieudo/*.png`  
-> **Hàm/lớp chính (dòng):** Kịch bản thực thi tuần tự từ đầu đến cuối  
-> **Ghi chú:** `python execute_experiments.py`  
-> *307 dòng · SHA-256 `66cee95d5224…`*
-
-```py
-  1 | import os
-  2 | import sys
-  3 | import numpy as np
-  4 | import pandas as pd
-  5 | import matplotlib.pyplot as plt
-  6 | import seaborn as sns
-  7 | 
-  8 | # Ensure local sklearn package can be imported
-  9 | sys.path.insert(0, os.path.abspath('Chuong4_Machine_Learning'))
- 10 | sys.path.insert(0, os.path.abspath('.'))
- 11 | 
- 12 | import sklearn
- 13 | from sklearn.model_selection import train_test_split
- 14 | from sklearn.preprocessing import StandardScaler, OneHotEncoder, OrdinalEncoder
- 15 | from sklearn.compose import ColumnTransformer
- 16 | from sklearn.pipeline import Pipeline
- 17 | from sklearn.linear_model import LinearRegression, Ridge
- 18 | from sklearn.ensemble import RandomForestRegressor
- 19 | from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error, mean_absolute_percentage_error
- 20 | 
- 21 | print("=" * 70)
- 22 | print(f"BẮT ĐẦU QUY TRÌNH THỰC NGHIỆM MACHINE LEARNING (scikit-learn v{sklearn.__version__})")
- 23 | print("=" * 70)
- 24 | 
- 25 | # 1. Đọc và kiểm tra dữ liệu
- 26 | csv_path = 'data_pythonkhdl_cleaned_phase.csv'
- 27 | if not os.path.exists(csv_path):
- 28 |     raise FileNotFoundError(f"Không tìm thấy file {csv_path}")
- 29 | 
- 30 | df = pd.read_csv(csv_path)
- 31 | print(f"Kích thước tập dữ liệu: {df.shape[0]:,} dòng x {df.shape[1]} cột")
- 32 | 
- 33 | # Danh sách đặc trưng X và biến mục tiêu Y
- 34 | features_X = [
- 35 |     'Job_Title', 'Department', 'Education_Level', 'Gender',
- 36 |     'Age', 'Years_At_Company', 'Performance_Score',
- 37 |     'Work_Hours_Per_Week', 'Overtime_Hours', 'Projects_Handled',
- 38 |     'Sick_Days', 'Remote_Work_Frequency', 'Team_Size', 'Training_Hours'
- 39 | ]
- 40 | target_Y = 'Monthly_Salary'
- 41 | 
- 42 | # Kiểm tra sự tồn tại của các cột
- 43 | for col in features_X + [target_Y]:
- 44 |     assert col in df.columns, f"Cột {col} không tồn tại trong dữ liệu!"
- 45 | 
- 46 | # Kiểm tra phân phối biến mục tiêu
- 47 | y_skew = df[target_Y].skew()
- 48 | y_mean = df[target_Y].mean()
- 49 | y_median = df[target_Y].median()
- 50 | y_std = df[target_Y].std()
- 51 | print(f"Biến mục tiêu {target_Y}: Mean=${y_mean:,.2f}, Median=${y_median:,.2f}, Std=${y_std:,.2f}, Skewness={y_skew:+.4f}")
- 52 | print("-> Quyết định: Giữ nguyên thang đo gốc USD (không biến đổi logarit) do độ lệch Skewness xấp xỉ 0 (phân phối đối xứng).")
- 53 | 
- 54 | # 2. Tách X và Y (loại bỏ Employee_ID và Resigned)
- 55 | X = df[features_X].copy()
- 56 | y = df[target_Y].values.astype(np.float64)
- 57 | 
- 58 | # 3. Chia tập Train và Test (80% Train, 20% Test, random_state=42)
- 59 | X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42, shuffle=True)
- 60 | print(f"Số lượng quan sát tập Huấn luyện (Train): {len(X_train):,} dòng ({len(X_train)/len(df)*100:.1f}%)")
- 61 | print(f"Số lượng quan sát tập Kiểm tra (Test):    {len(X_test):,} dòng ({len(X_test)/len(df)*100:.1f}%)")
- 62 | 
- 63 | # 4. Xây dựng Pipeline và ColumnTransformer
- 64 | numeric_features = [
- 65 |     'Age', 'Years_At_Company', 'Performance_Score', 'Work_Hours_Per_Week',
- 66 |     'Overtime_Hours', 'Projects_Handled', 'Sick_Days', 'Remote_Work_Frequency',
- 67 |     'Team_Size', 'Training_Hours'
- 68 | ]
- 69 | ordinal_features = ['Education_Level']
- 70 | nominal_features = ['Job_Title', 'Department', 'Gender']
- 71 | 
- 72 | edu_categories = [['High School', 'Bachelor', 'Master', 'PhD']]
- 73 | 
- 74 | preprocessor = ColumnTransformer(
- 75 |     transformers=[
- 76 |         ('num', StandardScaler(), numeric_features),
- 77 |         ('ord', OrdinalEncoder(categories=edu_categories), ordinal_features),
- 78 |         ('nom', OneHotEncoder(handle_unknown='ignore', sparse_output=False), nominal_features)
- 79 |     ],
- 80 |     remainder='drop'
- 81 | )
- 82 | 
- 83 | # 5. Huấn luyện 3 mô hình hồi quy
- 84 | models = {
- 85 |     'Linear Regression': LinearRegression(fit_intercept=True),
- 86 |     'Ridge Regression': Ridge(alpha=1.0, fit_intercept=True),
- 87 |     'Random Forest': RandomForestRegressor(
- 88 |         n_estimators=30,
- 89 |         max_depth=12,
- 90 |         min_samples_split=20,
- 91 |         max_features='sqrt',
- 92 |         random_state=42,
- 93 |         n_jobs=-1
- 94 |     )
- 95 | }
- 96 | 
- 97 | pipelines = {}
- 98 | predictions = {}
- 99 | metrics_list = []
-100 | 
-101 | print("\n" + "=" * 70)
-102 | print("HUẤN LUYỆN VÀ ĐÁNH GIÁ 3 MÔ HÌNH TRÊN TẬP TEST")
-103 | print("=" * 70)
-104 | 
-105 | for name, model in models.items():
-106 |     print(f"Đang huấn luyện mô hình: {name}...")
-107 |     pipe = Pipeline(steps=[
-108 |         ('preprocessor', preprocessor),
-109 |         ('regressor', model)
-110 |     ])
-111 |     
-112 |     # Chỉ fit trên tập Train
-113 |     pipe.fit(X_train, y_train)
-114 |     pipelines[name] = pipe
-115 |     
-116 |     # Dự báo trên tập Test
-117 |     y_pred = pipe.predict(X_test)
-118 |     predictions[name] = y_pred
-119 |     
-120 |     # Tính 4 chỉ số
-121 |     r2 = r2_score(y_test, y_pred)
-122 |     rmse = np.sqrt(mean_squared_error(y_test, y_pred))
-123 |     mae = mean_absolute_error(y_test, y_pred)
-124 |     mape = mean_absolute_percentage_error(y_test, y_pred) * 100.0
-125 |     
-126 |     metrics_list.append({
-127 |         'Mô hình': name,
-128 |         'R² Score': round(r2, 4),
-129 |         'RMSE (USD)': round(rmse, 2),
-130 |         'MAE (USD)': round(mae, 2),
-131 |         'MAPE (%)': round(mape, 2)
-132 |     })
-133 |     print(f"  -> {name}: R² = {r2:.4f} | RMSE = ${rmse:,.2f} | MAE = ${mae:,.2f} | MAPE = {mape:.2f}%")
-134 | 
-135 | df_results = pd.DataFrame(metrics_list)
-136 | print("\nBẢNG TỔNG HỢP HIỆU NĂNG 3 MÔ HÌNH TRÊN TẬP TEST:")
-137 | print(df_results.to_string(index=False))
-138 | 
-139 | # Xuất kết quả so sánh mô hình ra CSV
-140 | out_dir = 'Chuong4_Machine_Learning'
-141 | os.makedirs(out_dir, exist_ok=True)
-142 | csv_results_path = os.path.join(out_dir, 'ket_qua_so_sanh_mo_hinh.csv')
-143 | df_results.to_csv(csv_results_path, index=False, encoding='utf-8-sig')
-144 | print(f"-> Đã lưu bảng kết quả vào: {csv_results_path}")
-145 | 
-146 | # 6. Trích xuất Feature Importance từ Random Forest
-147 | rf_model = pipelines['Random Forest'].named_steps['regressor']
-148 | prep_fitted = pipelines['Random Forest'].named_steps['preprocessor']
-149 | feature_names_out = prep_fitted.get_feature_names_out()
-150 | 
-151 | rf_importances = rf_model.feature_importances_ * 100.0
-152 | 
-153 | df_importance = pd.DataFrame({
-154 |     'Dac_Trung': feature_names_out,
-155 |     'Do_Quan_Trong_Phan_Tram': rf_importances
-156 | }).sort_values(by='Do_Quan_Trong_Phan_Tram', ascending=False).reset_index(drop=True)
-157 | 
-158 | df_importance['Thu_Hang'] = range(1, len(df_importance) + 1)
-159 | df_importance['Do_Quan_Trong_Tich_Luy_%'] = df_importance['Do_Quan_Trong_Phan_Tram'].cumsum()
-160 | 
-161 | csv_importance_path = os.path.join(out_dir, 'feature_importance.csv')
-162 | df_importance.to_csv(csv_importance_path, index=False, encoding='utf-8-sig')
-163 | print(f"-> Đã lưu bảng Feature Importance vào: {csv_importance_path}")
-164 | 
-165 | print("\nTOP 10 ĐẶC TRƯNG QUAN TRỌNG NHẤT (RANDOM FOREST):")
-166 | print(df_importance.head(10)[['Thu_Hang', 'Dac_Trung', 'Do_Quan_Trong_Phan_Tram', 'Do_Quan_Trong_Tich_Luy_%']].to_string(index=False))
-167 | 
-168 | # 7. Xuất file dự báo trên tập Test
-169 | df_test_preds = X_test.copy()
-170 | df_test_preds['Actual_Monthly_Salary'] = y_test
-171 | df_test_preds['Pred_LinearRegression'] = np.round(predictions['Linear Regression'], 2)
-172 | df_test_preds['Pred_RidgeRegression'] = np.round(predictions['Ridge Regression'], 2)
-173 | df_test_preds['Pred_RandomForest'] = np.round(predictions['Random Forest'], 2)
-174 | df_test_preds['Residual_BestModel_OLS'] = np.round(y_test - predictions['Linear Regression'], 2)
-175 | 
-176 | csv_preds_path = os.path.join(out_dir, 'du_bao_test.csv')
-177 | df_test_preds.to_csv(csv_preds_path, index=False, encoding='utf-8-sig')
-178 | print(f"-> Đã lưu file dự báo tập Test vào: {csv_preds_path}")
-179 | 
-180 | # 8. Trực quan hóa kết quả (Lưu >= 300 DPI)
-181 | bieudo_dir = os.path.join(out_dir, 'bieudo')
-182 | os.makedirs(bieudo_dir, exist_ok=True)
-183 | 
-184 | # Thiết lập phong cách đồ họa chuyên nghiệp
-185 | plt.rcParams['font.sans-serif'] = 'DejaVu Sans'
-186 | plt.rcParams['axes.edgecolor'] = '#cccccc'
-187 | plt.rcParams['axes.linewidth'] = 0.8
-188 | 
-189 | # Biểu đồ 1: So sánh R² của 3 mô hình
-190 | fig, ax = plt.subplots(figsize=(8, 5), dpi=300)
-191 | colors = ['#1f77b4', '#2ca02c', '#ff7f0e']
-192 | bars = ax.bar(df_results['Mô hình'], df_results['R² Score'], color=colors, width=0.5, edgecolor='black', linewidth=0.8)
-193 | 
-194 | for bar in bars:
-195 |     height = bar.get_height()
-196 |     ax.annotate(f'{height:.4f}\n({height*100:.1f}%)',
-197 |                 xy=(bar.get_x() + bar.get_width() / 2, height),
-198 |                 xytext=(0, 4), textcoords="offset points",
-199 |                 ha='center', va='bottom', fontsize=11, fontweight='bold')
-200 | 
-201 | ax.set_ylim(0, 0.8)
-202 | ax.set_title('HÌNH 4.1: SO SÁNH HỆ SỐ XÁC ĐỊNH ($R^2$) TRÊN TẬP KIỂM TRA (TESTING SET)', fontsize=12, fontweight='bold', pad=15)
-203 | ax.set_xlabel('Thuật Toán Hồi Quy', fontsize=11, fontweight='bold', labelpad=10)
-204 | ax.set_ylabel('Hệ Số Xác Định ($R^2$)', fontsize=11, fontweight='bold', labelpad=10)
-205 | ax.grid(axis='y', linestyle='--', alpha=0.5)
-206 | plt.tight_layout()
-207 | fig1_path = os.path.join(bieudo_dir, 'so_sanh_R2.png')
-208 | plt.savefig(fig1_path, dpi=300)
-209 | plt.close()
-210 | print(f"-> Đã lưu biểu đồ: {fig1_path}")
-211 | 
-212 | # Biểu đồ 2: So sánh RMSE và MAE
-213 | fig, ax = plt.subplots(figsize=(9, 5.5), dpi=300)
-214 | x_pos = np.arange(len(df_results))
-215 | bar_width = 0.35
-216 | 
-217 | bars_rmse = ax.bar(x_pos - bar_width/2, df_results['RMSE (USD)'], width=bar_width, label='RMSE (USD)', color='#d62728', edgecolor='black', linewidth=0.8)
-218 | bars_mae = ax.bar(x_pos + bar_width/2, df_results['MAE (USD)'], width=bar_width, label='MAE (USD)', color='#1f77b4', edgecolor='black', linewidth=0.8)
-219 | 
-220 | for bar in bars_rmse:
-221 |     h = bar.get_height()
-222 |     ax.annotate(f'${h:,.0f}', xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3), textcoords="offset points", ha='center', va='bottom', fontsize=9, fontweight='bold')
-223 | 
-224 | for bar in bars_mae:
-225 |     h = bar.get_height()
-226 |     ax.annotate(f'${h:,.0f}', xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3), textcoords="offset points", ha='center', va='bottom', fontsize=9, fontweight='bold')
-227 | 
-228 | ax.set_xticks(x_pos)
-229 | ax.set_xticklabels(df_results['Mô hình'], fontsize=11, fontweight='bold')
-230 | ax.set_ylim(0, 1050)
-231 | ax.set_title('HÌNH 4.2: SO SÁNH SAI SỐ RMSE VÀ MAE GIỮA CÁC MÔ HÌNH HỒI QUY', fontsize=12, fontweight='bold', pad=15)
-232 | ax.set_xlabel('Thuật Toán Hồi Quy', fontsize=11, fontweight='bold', labelpad=10)
-233 | ax.set_ylabel('Mức Sai Số (USD)', fontsize=11, fontweight='bold', labelpad=10)
-234 | ax.legend(frameon=True, facecolor='white', framealpha=0.9)
-235 | ax.grid(axis='y', linestyle='--', alpha=0.5)
-236 | plt.tight_layout()
-237 | fig2_path = os.path.join(bieudo_dir, 'so_sanh_RMSE_MAE.png')
-238 | plt.savefig(fig2_path, dpi=300)
-239 | plt.close()
-240 | print(f"-> Đã lưu biểu đồ: {fig2_path}")
-241 | 
-242 | # Biểu đồ 3: Actual vs Predicted của mô hình tốt nhất (Linear Regression)
-243 | fig, ax = plt.subplots(figsize=(7.5, 6.5), dpi=300)
-244 | y_pred_best = predictions['Linear Regression']
-245 | 
-246 | # Lấy mẫu 2,000 điểm ngẫu nhiên để biểu đồ phân tán rõ nét, không bị đen đặc
-247 | sample_mask = np.random.RandomState(42).choice(len(y_test), size=2500, replace=False)
-248 | ax.scatter(y_test[sample_mask], y_pred_best[sample_mask], alpha=0.35, color='#1f77b4', edgecolors='none', s=25, label='Điểm quan sát (Mẫu N=2,500)')
-249 | 
-250 | # Đường chéo lý tưởng 45 độ (y = x)
-251 | min_val = min(y_test.min(), y_pred_best.min()) - 200
-252 | max_val = max(y_test.max(), y_pred_best.max()) + 200
-253 | ax.plot([min_val, max_val], [min_val, max_val], color='#d62728', linestyle='--', linewidth=2.0, label='Đường chuẩn tuyệt đối (Actual = Predicted)')
-254 | 
-255 | ax.set_xlim(min_val, max_val)
-256 | ax.set_ylim(min_val, max_val)
-257 | ax.set_title('HÌNH 4.3: ĐỐI CHIẾU LƯƠNG THỰC TẾ VS. DỰ BÁO (MÔ HÌNH LINEAR REGRESSION)', fontsize=11, fontweight='bold', pad=15)
-258 | ax.set_xlabel('Mức Lương Thực Tế (Monthly_Salary - USD)', fontsize=10, fontweight='bold', labelpad=10)
-259 | ax.set_ylabel('Mức Lương Dự Báo (Predicted Salary - USD)', fontsize=10, fontweight='bold', labelpad=10)
-260 | ax.legend(loc='upper left', frameon=True, facecolor='white', framealpha=0.9)
-261 | ax.grid(True, linestyle='--', alpha=0.5)
-262 | plt.tight_layout()
-263 | fig3_path = os.path.join(bieudo_dir, 'actual_vs_predicted.png')
-264 | plt.savefig(fig3_path, dpi=300)
-265 | plt.close()
-266 | print(f"-> Đã lưu biểu đồ: {fig3_path}")
-267 | 
-268 | # Biểu đồ 4: Top 10 Feature Importance
-269 | top10_imp = df_importance.head(10).sort_values(by='Do_Quan_Trong_Phan_Tram', ascending=True)
-270 | 
-271 | # Đặt tên tiếng Việt rõ nghĩa cho biểu đồ
-272 | vietnamese_names = {
-273 |     'nom__Job_Title_Technician': 'Chức danh: Technician (Kỹ thuật viên)',
-274 |     'num__Performance_Score': 'Điểm Hiệu suất (Performance Score)',
-275 |     'nom__Job_Title_Manager': 'Chức danh: Manager (Trưởng phòng/Quản lý)',
-276 |     'nom__Job_Title_Engineer': 'Chức danh: Engineer (Kỹ sư)',
-277 |     'nom__Job_Title_Analyst': 'Chức danh: Analyst (Chuyên viên phân tích)',
-278 |     'nom__Job_Title_Specialist': 'Chức danh: Specialist (Chuyên viên)',
-279 |     'nom__Job_Title_Consultant': 'Chức danh: Consultant (Tư vấn viên)',
-280 |     'nom__Job_Title_Developer': 'Chức danh: Developer (Lập trình viên)',
-281 |     'num__Training_Hours': 'Số Giờ Đào tạo (Training Hours)',
-282 |     'num__Overtime_Hours': 'Số Giờ Làm thêm (Overtime Hours)',
-283 |     'num__Years_At_Company': 'Thâm niên (Years at Company)',
-284 |     'ord__Education_Level': 'Trình độ Học vấn (Education Level)'
-285 | }
-286 | labels_vn = [vietnamese_names.get(x, x) for x in top10_imp['Dac_Trung']]
-287 | 
-288 | fig, ax = plt.subplots(figsize=(10, 6), dpi=300)
-289 | bars_imp = ax.barh(labels_vn, top10_imp['Do_Quan_Trong_Phan_Tram'], color='#2ca02c', edgecolor='black', linewidth=0.8, height=0.6)
-290 | 
-291 | for bar in bars_imp:
-292 |     w = bar.get_width()
-293 |     ax.annotate(f'{w:.2f}%', xy=(w, bar.get_y() + bar.get_height()/2), xytext=(5, 0), textcoords="offset points", ha='left', va='center', fontsize=10, fontweight='bold')
-294 | 
-295 | ax.set_xlim(0, max(top10_imp['Do_Quan_Trong_Phan_Tram']) * 1.15)
-296 | ax.set_title('HÌNH 4.4: TOP 10 ĐẶC TRƯNG QUAN TRỌNG NHẤT (MÔ HÌNH RANDOM FOREST)', fontsize=12, fontweight='bold', pad=15)
-297 | ax.set_xlabel('Độ Quan Trọng Giảm Thiểu Tạp Chất - MDI (%)', fontsize=11, fontweight='bold', labelpad=10)
-298 | ax.grid(axis='x', linestyle='--', alpha=0.5)
-299 | plt.tight_layout()
-300 | fig4_path = os.path.join(bieudo_dir, 'feature_importance_top10.png')
-301 | plt.savefig(fig4_path, dpi=300)
-302 | plt.close()
-303 | print(f"-> Đã lưu biểu đồ: {fig4_path}")
-304 | 
-305 | print("\n" + "=" * 70)
-306 | print("HOÀN THÀNH TOÀN BỘ QUY TRÌNH THỰC NGHIỆM VÀ XUẤT BẢN FILE ĐẦU RA!")
-307 | print("=" * 70)
-```
-
-### 14\. `Chương 4_XÂY DỰNG MÔ HÌNH VÀ ĐÁNH GIÁ HIỆU NĂNG/mo_hinh_ml_chuong4.ipynb`
-
-> **Vai trò:** Sổ tay Jupyter trình bày đầy đủ quy trình mô hình hóa Chương 4 kèm kết quả bảng, biểu đồ và thảo luận thực nghiệm C&B.  
-> **Mục trong bài:** 4.1–4.6 (Bảng 4.1–4.3, Hình 4.1–4.4)  
-> **Đầu vào → đầu ra:** `data_pythonkhdl_cleaned_phase.csv` → `ket_qua_so_sanh_mo_hinh.csv`, `feature_importance.csv`, `du_bao_test.csv`, `bieudo/*.png`  
-> **Hàm/lớp chính (dòng):** Trích xuất 9 ô mã nguồn (Cell 2–18)  
-> **Ghi chú:** Mã nguồn trích từ các ô `code` của sổ tay.  
-> *266 dòng · SHA-256 `27cdc6611056…`*
-
-```py
-  1 | # %% [Cell 2]
-  2 | # Khởi tạo môi trường lập trình và nạp các thư viện khoa học dữ liệu cốt lõi
-  3 | import os
-  4 | import sys
-  5 | import numpy as np
-  6 | import pandas as pd
-  7 | import matplotlib.pyplot as plt
-  8 | import seaborn as sns
-  9 | 
- 10 | # Đảm bảo đường dẫn import tương thích tuyệt đối trong workspace
- 11 | current_dir = os.path.dirname(os.path.abspath('__file__'))
- 12 | parent_dir = os.path.abspath(os.path.join(current_dir, '..'))
- 13 | for d in [current_dir, parent_dir, os.path.join(parent_dir, 'Chuong4_Machine_Learning')]:
- 14 |     if d not in sys.path:
- 15 |         sys.path.insert(0, d)
- 16 | 
- 17 | # Nạp các module Scikit-learn chuẩn mực
- 18 | from sklearn.model_selection import train_test_split
- 19 | from sklearn.preprocessing import StandardScaler, OneHotEncoder, OrdinalEncoder
- 20 | from sklearn.compose import ColumnTransformer
- 21 | from sklearn.pipeline import Pipeline
- 22 | from sklearn.linear_model import LinearRegression, Ridge
- 23 | from sklearn.ensemble import RandomForestRegressor
- 24 | from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error, mean_absolute_percentage_error
- 25 | 
- 26 | # Thiết lập định dạng hiển thị số thực trên Pandas
- 27 | pd.set_option('display.float_format', lambda x: '%.2f' % x)
- 28 | print('Đã nạp thành công các thư viện Scikit-learn, Pandas, NumPy, Matplotlib!')
- 29 | # %% [Cell 4]
- 30 | # Xác định đường dẫn tệp tương đối, độc lập với môi trường máy chủ
- 31 | data_path = 'data_pythonkhdl_cleaned_phase.csv'
- 32 | if not os.path.exists(data_path):
- 33 |     data_path = os.path.join('..', 'data_pythonkhdl_cleaned_phase.csv')
- 34 | 
- 35 | df = pd.read_csv(data_path)
- 36 | print(f'Kích thước tập dữ liệu nghiên cứu: {df.shape[0]:,} dòng x {df.shape[1]} cột')
- 37 | 
- 38 | # Kiểm tra tổng số ô khuyết trên toàn bộ dữ liệu
- 39 | total_nulls = df.isnull().sum().sum()
- 40 | print(f'Tổng số giá trị khuyết (Missing Values): {total_nulls} ô (Tỷ lệ: 0.00% tuyệt đối)')
- 41 | 
- 42 | # Thống kê mô tả biến mục tiêu Monthly_Salary
- 43 | salary_col = df['Monthly_Salary']
- 44 | print('\n--- THỐNG KÊ MÔ TẢ BIẾN MỤC TIÊU (Monthly_Salary) ---')
- 45 | print(f'Số lượng quan sát (N)  : {len(salary_col):,} nhân sự')
- 46 | print(f'Giá trị trung bình (Mean): ${salary_col.mean():,.2f}')
- 47 | print(f'Trung vị (Median)       : ${salary_col.median():,.2f}')
- 48 | print(f'Độ lệch chuẩn (Std)     : ${salary_col.std():,.2f}')
- 49 | print(f'Giá trị nhỏ nhất (Min)  : ${salary_col.min():,.2f}')
- 50 | print(f'Giá trị lớn nhất (Max)  : ${salary_col.max():,.2f}')
- 51 | print(f'Hệ số độ lệch (Skewness): {salary_col.skew():+.4f}')
- 52 | 
- 53 | # Luận giải khoa học về thang đo
- 54 | print('\n-> LUẬN GIẢI KỸ THUẬT: Skewness = +0.0937 (rất gần 0, phân phối gần như đối xứng hoàn hảo).')
- 55 | print('   Do đó, nhóm quyết định GIỮ NGUYÊN THANG ĐO GỐC (USD), không áp dụng hàm logarit,')
- 56 | print('   giúp kết quả dự báo có thể diễn giải và ứng dụng trực tiếp vào bảng lương doanh nghiệp.')
- 57 | # %% [Cell 6]
- 58 | features_X = [
- 59 |     'Job_Title', 'Department', 'Education_Level', 'Gender',
- 60 |     'Age', 'Years_At_Company', 'Performance_Score',
- 61 |     'Work_Hours_Per_Week', 'Overtime_Hours', 'Projects_Handled',
- 62 |     'Sick_Days', 'Remote_Work_Frequency', 'Team_Size', 'Training_Hours'
- 63 | ]
- 64 | target_Y = 'Monthly_Salary'
- 65 | 
- 66 | X = df[features_X].copy()
- 67 | y = df[target_Y].values.astype(np.float64)
- 68 | 
- 69 | print(f'Số lượng đặc trưng giải thích đầu vào (X): {len(features_X)} đặc trưng')
- 70 | print(f'Kiểu dữ liệu biến mục tiêu (y): {y.dtype}')
- 71 | display(X.head(5))
- 72 | # %% [Cell 8]
- 73 | X_train, X_test, y_train, y_test = train_test_split(
- 74 |     X, y, test_size=0.2, random_state=42, shuffle=True
- 75 | )
- 76 | 
- 77 | print(f'Số lượng quan sát tập Huấn luyện (Train Set): {len(X_train):,} dòng ({len(X_train)/len(df)*100:.1f}%)')
- 78 | print(f'Số lượng quan sát tập Kiểm tra (Test Set)   : {len(X_test):,} dòng ({len(X_test)/len(df)*100:.1f}%)')
- 79 | print(f'Tổng cộng: {len(X_train) + len(X_test):,} dòng (100.0%)')
- 80 | # %% [Cell 10]
- 81 | numeric_features = [
- 82 |     'Age', 'Years_At_Company', 'Performance_Score', 'Work_Hours_Per_Week',
- 83 |     'Overtime_Hours', 'Projects_Handled', 'Sick_Days', 'Remote_Work_Frequency',
- 84 |     'Team_Size', 'Training_Hours'
- 85 | ]
- 86 | ordinal_features = ['Education_Level']
- 87 | nominal_features = ['Job_Title', 'Department', 'Gender']
- 88 | 
- 89 | edu_hierarchy = [['High School', 'Bachelor', 'Master', 'PhD']]
- 90 | 
- 91 | preprocessor = ColumnTransformer(
- 92 |     transformers=[
- 93 |         ('num', StandardScaler(), numeric_features),
- 94 |         ('ord', OrdinalEncoder(categories=edu_hierarchy), ordinal_features),
- 95 |         ('nom', OneHotEncoder(handle_unknown='ignore', sparse_output=False), nominal_features)
- 96 |     ],
- 97 |     remainder='drop'
- 98 | )
- 99 | 
-100 | # Thử nghiệm fit trên tập Train và trích xuất không gian đặc trưng đầu ra
-101 | preprocessor.fit(X_train)
-102 | feature_names_out = preprocessor.get_feature_names_out()
-103 | print(f'Tổng số chiều không gian đặc trưng sau khi mã hóa: {len(feature_names_out)} chiều')
-104 | print('\nDanh sách 15 đặc trưng đầu tiên sau tiền xử lý:')
-105 | for i, f in enumerate(feature_names_out[:15]):
-106 |     print(f'  {i+1}. {f}')
-107 | # %% [Cell 12]
-108 | models = {
-109 |     'Linear Regression': LinearRegression(fit_intercept=True),
-110 |     'Ridge Regression': Ridge(alpha=1.0, fit_intercept=True),
-111 |     'Random Forest': RandomForestRegressor(
-112 |         n_estimators=30,
-113 |         max_depth=12,
-114 |         min_samples_split=20,
-115 |         max_features='sqrt',
-116 |         random_state=42,
-117 |         n_jobs=-1
-118 |     )
-119 | }
-120 | 
-121 | results = []
-122 | fitted_pipelines = {}
-123 | predictions_dict = {}
-124 | 
-125 | print('=' * 75)
-126 | print('QUÁ TRÌNH HUẤN LUYỆN VÀ ĐÁNH GIÁ 3 MÔ HÌNH TRÊN TẬP KIỂM TRA (TEST SET):')
-127 | print('=' * 75)
-128 | 
-129 | for name, model in models.items():
-130 |     pipe = Pipeline([
-131 |         ('preprocessor', preprocessor),
-132 |         ('regressor', model)
-133 |     ])
-134 |     
-135 |     # Huấn luyện chỉ trên tập Train
-136 |     pipe.fit(X_train, y_train)
-137 |     fitted_pipelines[name] = pipe
-138 |     
-139 |     # Dự báo trên tập Test độc lập
-140 |     y_pred = pipe.predict(X_test)
-141 |     predictions_dict[name] = y_pred
-142 |     
-143 |     # Tính toán 4 chỉ số đo lường hiệu năng
-144 |     r2 = r2_score(y_test, y_pred)
-145 |     rmse = np.sqrt(mean_squared_error(y_test, y_pred))
-146 |     mae = mean_absolute_error(y_test, y_pred)
-147 |     mape = mean_absolute_percentage_error(y_test, y_pred) * 100.0
-148 |     
-149 |     results.append({
-150 |         'Mô hình Thuật toán': name,
-151 |         'R² Score': round(r2, 4),
-152 |         'RMSE (USD)': round(rmse, 2),
-153 |         'MAE (USD)': round(mae, 2),
-154 |         'MAPE (%)': round(mape, 2)
-155 |     })
-156 |     print(f'[{name:^18}] -> R²: {r2:.4f} | RMSE: ${rmse:,.2f} | MAE: ${mae:,.2f} | MAPE: {mape:.2f}%')
-157 | 
-158 | df_metrics = pd.DataFrame(results)
-159 | 
-160 | # Lưu bảng so sánh kết quả ra file CSV
-161 | csv_path = 'ket_qua_so_sanh_mo_hinh.csv'
-162 | df_metrics.to_csv(csv_path, index=False, encoding='utf-8-sig')
-163 | print(f'\n-> Đã lưu bảng kết quả tổng hợp vào: {csv_path}')
-164 | display(df_metrics)
-165 | # %% [Cell 14]
-166 | os.makedirs('bieudo', exist_ok=True)
-167 | 
-168 | # 1. Biểu đồ so sánh R2
-169 | fig, ax = plt.subplots(figsize=(8, 4.8), dpi=300)
-170 | bars = ax.bar(df_metrics['Mô hình Thuật toán'], df_metrics['R² Score'], color=['#1f77b4', '#2ca02c', '#ff7f0e'], width=0.45, edgecolor='black', linewidth=0.8)
-171 | for bar in bars:
-172 |     h = bar.get_height()
-173 |     ax.annotate(f'{h:.4f}\n({h*100:.1f}%)', xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 4), textcoords='offset points', ha='center', va='bottom', fontsize=11, fontweight='bold')
-174 | ax.set_ylim(0, 0.8)
-175 | ax.set_title('HÌNH 4.1: SO SÁNH HỆ SỐ XÁC ĐỊNH ($R^2$) TRÊN TẬP KIỂM TRA (TEST SET)', fontsize=11, fontweight='bold', pad=15)
-176 | ax.set_ylabel('Hệ Số Xác Định ($R^2$)', fontsize=10, fontweight='bold')
-177 | ax.grid(axis='y', linestyle='--', alpha=0.5)
-178 | plt.tight_layout()
-179 | plt.savefig('bieudo/so_sanh_R2.png', dpi=300)
-180 | plt.show()
-181 | 
-182 | # 2. Biểu đồ so sánh RMSE và MAE
-183 | fig, ax = plt.subplots(figsize=(9, 5), dpi=300)
-184 | x_pos = np.arange(len(df_metrics))
-185 | w = 0.35
-186 | bars_rmse = ax.bar(x_pos - w/2, df_metrics['RMSE (USD)'], width=w, label='RMSE (USD)', color='#d62728', edgecolor='black', linewidth=0.8)
-187 | bars_mae = ax.bar(x_pos + w/2, df_metrics['MAE (USD)'], width=w, label='MAE (USD)', color='#1f77b4', edgecolor='black', linewidth=0.8)
-188 | for bar in bars_rmse:
-189 |     h = bar.get_height()
-190 |     ax.annotate(f'${h:,.0f}', xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3), textcoords='offset points', ha='center', va='bottom', fontsize=9, fontweight='bold')
-191 | for bar in bars_mae:
-192 |     h = bar.get_height()
-193 |     ax.annotate(f'${h:,.0f}', xy=(bar.get_x() + bar.get_width()/2, h), xytext=(0, 3), textcoords='offset points', ha='center', va='bottom', fontsize=9, fontweight='bold')
-194 | ax.set_xticks(x_pos)
-195 | ax.set_xticklabels(df_metrics['Mô hình Thuật toán'], fontsize=10, fontweight='bold')
-196 | ax.set_ylim(0, 1050)
-197 | ax.set_title('HÌNH 4.2: SO SÁNH SAI SỐ RMSE VÀ MAE (USD) GIỮA CÁC MÔ HÌNH', fontsize=11, fontweight='bold', pad=15)
-198 | ax.set_ylabel('Mức Sai Số (USD)', fontsize=10, fontweight='bold')
-199 | ax.legend(frameon=True, facecolor='white', framealpha=0.9)
-200 | ax.grid(axis='y', linestyle='--', alpha=0.5)
-201 | plt.tight_layout()
-202 | plt.savefig('bieudo/so_sanh_RMSE_MAE.png', dpi=300)
-203 | plt.show()
-204 | 
-205 | # 3. Biểu đồ Actual vs Predicted
-206 | fig, ax = plt.subplots(figsize=(7, 6), dpi=300)
-207 | y_pred_best = predictions_dict['Linear Regression']
-208 | sample_idx = np.random.RandomState(42).choice(len(y_test), size=2500, replace=False)
-209 | ax.scatter(y_test[sample_idx], y_pred_best[sample_idx], alpha=0.35, color='#1f77b4', edgecolors='none', s=25, label='Điểm quan sát (Mẫu N=2,500)')
-210 | min_v, max_v = min(y_test.min(), y_pred_best.min()) - 200, max(y_test.max(), y_pred_best.max()) + 200
-211 | ax.plot([min_v, max_v], [min_v, max_v], color='#d62728', linestyle='--', linewidth=2.0, label='Đường chuẩn lý tưởng (Actual = Predicted)')
-212 | ax.set_xlim(min_v, max_v)
-213 | ax.set_ylim(min_v, max_v)
-214 | ax.set_title('HÌNH 4.3: ĐỐI CHIẾU LƯƠNG THỰC TẾ VS. DỰ BÁO (LINEAR REGRESSION)', fontsize=11, fontweight='bold', pad=15)
-215 | ax.set_xlabel('Lương Thực Tế (Monthly_Salary - USD)', fontsize=10, fontweight='bold')
-216 | ax.set_ylabel('Lương Dự Báo (Predicted Salary - USD)', fontsize=10, fontweight='bold')
-217 | ax.legend(loc='upper left', frameon=True, facecolor='white', framealpha=0.9)
-218 | ax.grid(True, linestyle='--', alpha=0.5)
-219 | plt.tight_layout()
-220 | plt.savefig('bieudo/actual_vs_predicted.png', dpi=300)
-221 | plt.show()
-222 | # %% [Cell 16]
-223 | rf_engine = fitted_pipelines['Random Forest'].named_steps['regressor']
-224 | importances = rf_engine.feature_importances_ * 100.0
-225 | 
-226 | df_imp = pd.DataFrame({
-227 |     'Đặc Trưng (Feature)': feature_names_out,
-228 |     'Độ Quan Trọng (%)': importances
-229 | }).sort_values(by='Độ Quan Trọng (%)', ascending=False).reset_index(drop=True)
-230 | 
-231 | df_imp['Thứ Hạng'] = range(1, len(df_imp) + 1)
-232 | df_imp['Độ Quan Trọng Tích Lũy (%)'] = df_imp['Độ Quan Trọng (%)'].cumsum()
-233 | 
-234 | # Lưu tệp feature_importance.csv
-235 | df_imp.to_csv('feature_importance.csv', index=False, encoding='utf-8-sig')
-236 | print('-> Đã lưu bảng độ quan trọng đặc trưng vào: feature_importance.csv\n')
-237 | 
-238 | print('BẢNG TOP 10 ĐẶC TRƯNG QUAN TRỌNG NHẤT (RANDOM FOREST):')
-239 | display(df_imp.head(10)[['Thứ Hạng', 'Đặc Trưng (Feature)', 'Độ Quan Trọng (%)', 'Độ Quan Trọng Tích Lũy (%)']])
-240 | 
-241 | # Vẽ biểu đồ thanh ngang Top 10 Feature Importance
-242 | top10 = df_imp.head(10).sort_values(by='Độ Quan Trọng (%)', ascending=True)
-243 | fig, ax = plt.subplots(figsize=(10, 5.5), dpi=300)
-244 | bars = ax.barh(top10['Đặc Trưng (Feature)'], top10['Độ Quan Trọng (%)'], color='#2ca02c', edgecolor='black', linewidth=0.8, height=0.6)
-245 | for bar in bars:
-246 |     w = bar.get_width()
-247 |     ax.annotate(f'{w:.2f}%', xy=(w, bar.get_y() + bar.get_height()/2), xytext=(5, 0), textcoords='offset points', ha='left', va='center', fontsize=9.5, fontweight='bold')
-248 | ax.set_xlim(0, max(top10['Độ Quan Trọng (%)']) * 1.15)
-249 | ax.set_title('HÌNH 4.4: TOP 10 ĐẶC TRƯNG QUAN TRỌNG NHẤT (RANDOM FOREST - MDI)', fontsize=11, fontweight='bold', pad=15)
-250 | ax.set_xlabel('Mức Độ Đóng Góp Giảm Tạp Chất MDI (%)', fontsize=10, fontweight='bold')
-251 | ax.grid(axis='x', linestyle='--', alpha=0.5)
-252 | plt.tight_layout()
-253 | plt.savefig('bieudo/feature_importance_top10.png', dpi=300)
-254 | plt.show()
-255 | # %% [Cell 18]
-256 | df_test_export = X_test.copy()
-257 | df_test_export['Actual_Monthly_Salary'] = y_test
-258 | df_test_export['Pred_LinearRegression'] = np.round(predictions_dict['Linear Regression'], 2)
-259 | df_test_export['Pred_RidgeRegression'] = np.round(predictions_dict['Ridge Regression'], 2)
-260 | df_test_export['Pred_RandomForest'] = np.round(predictions_dict['Random Forest'], 2)
-261 | df_test_export['Residual_LinearRegression'] = np.round(y_test - predictions_dict['Linear Regression'], 2)
-262 | 
-263 | csv_preds_out = 'du_bao_test.csv'
-264 | df_test_export.to_csv(csv_preds_out, index=False, encoding='utf-8-sig')
-265 | print(f'-> Đã xuất thành công {len(df_test_export):,} dòng dự báo kiểm toán vào: {csv_preds_out}')
-266 | display(df_test_export[['Job_Title', 'Department', 'Performance_Score', 'Actual_Monthly_Salary', 'Pred_LinearRegression', 'Residual_LinearRegression']].head(5))
-```
+36 | # Chuyển các thuộc tính phân loại sang kiểu category
+37 | categorical_cols = [
+38 |     'Department',
+39 |     'Gender',
+40 |     'Job_Title',
+41 |     'Education_Level'
+42 | ]
+43 | 
+44 | for col in categorical_cols:
+45 |     if col in df_memory.columns:
+46 |         df_memory[col] = df_memory[col].astype('category')
+47 | 
+48 | # Thu gọn kiểu dữ liệu đối với các cột số nguyên int64
+49 | integer_cols = df_memory.select_dtypes(include=['int64']).columns
+50 | 
+51 | for col in integer_cols:
+52 |     df_memory[col] = pd.to_numeric(
+53 |         df_memory[col],
+54 |         downcast='integer'
+55 |     )
+56 | 
+57 | print("Đã hoàn thành tối ưu kiểu dữ liệu.")
+58 | print("Kích thước dữ liệu sau tối ưu:", df_memory.shape)
+59 | df_memory.info()
+60 | # %% [Cell 9]
+61 | memory_after = df_memory.memory_usage(deep=True).sum() / (1024 ** 2)
+62 | 
+63 | memory_reduced = memory_before - memory_after
+64 | reduction_percent = (
+65 |     memory_reduced / memory_before * 100
+66 |     if memory_before > 0 else 0
+67 | )
+68 | 
+69 | print("===== KẾT QUẢ TỐI ƯU BỘ NHỚ =====")
+70 | print(f"Dung lượng trước tối ưu: {memory_before:.2f} MB")
+71 | print(f"Dung lượng sau tối ưu:   {memory_after:.2f} MB")
+72 | print(f"Dung lượng tiết kiệm:    {memory_reduced:.2f} MB")
+73 | print(f"Tỷ lệ giảm bộ nhớ:       {reduction_percent:.2f}%")
+74 | # %% [Cell 11]
+75 | print("Kích thước dữ liệu ban đầu:", df.shape)
+76 | print("Kích thước dữ liệu sau tối ưu:", df_memory.shape)
+77 | 
+78 | # Kiểm tra dữ liệu có giữ nguyên giá trị hay không
+79 | print("Dữ liệu có được bảo toàn:",
+80 |       df.equals(df_memory))
+81 | ```
 
 &nbsp;
